@@ -82,16 +82,67 @@ def _save_debug(page, filename="debug.png"):
         pass
 
 
-def _fill_first(page, selectors, value, label, timeout=8000):
-    for sel in selectors:
-        try:
-            field = page.locator(sel).first
-            field.wait_for(state="visible", timeout=timeout)
-            field.fill(value)
-            print(f"    {label} filled ({sel})")
-            return True
-        except Exception:
-            pass
+def _diagnose(page):
+    """Print what the page actually looks like (safe to show in a public log)."""
+    try:
+        print(f"    [diag] URL   : {page.url}")
+        print(f"    [diag] title : {page.title()!r}")
+        print(f"    [diag] frames: {len(page.frames)}")
+        for i, fr in enumerate(page.frames):
+            try:
+                n_in = fr.locator("input").count()
+            except Exception:
+                n_in = "?"
+            print(f"    [diag]   frame {i}: {fr.url[:90]} inputs={n_in}")
+        body = page.inner_text("body", timeout=3000)
+        body = " ".join(body.split())[:400]
+        print(f"    [diag] body  : {body!r}")
+    except Exception as e:
+        print(f"    [diag] failed: {e}")
+
+
+def _open_login_form(page):
+    """Click the 'Log in' button so the email/password window shows."""
+    email_sel = 'input[type="email"], input[name="email"], input[autocomplete="username"]'
+    try:
+        if page.locator(email_sel).first.is_visible(timeout=2000):
+            return  # form already visible
+    except Exception:
+        pass
+    for frame in [page] + [f for f in page.frames if f != page.main_frame]:
+        for sel in [
+            "button:has-text('Log in')", "a:has-text('Log in')",
+            "button:has-text('Login')", "a:has-text('Login')",
+            "button:has-text('Sign in')", "a:has-text('Sign in')",
+            "[role='button']:has-text('Log in')",
+            "[class*='login' i]:visible", "[id*='login' i]:visible",
+        ]:
+            try:
+                btn = frame.locator(sel).first
+                if btn.is_visible(timeout=1500):
+                    btn.click()
+                    print(f"  Clicked login button ({sel})")
+                    time.sleep(2)
+                    _wait(page, "networkidle", 8000)
+                    return
+            except Exception:
+                pass
+    print("  ⚠  No login button found to click")
+
+
+def _fill_first(page, selectors, value, label, timeout=20000):
+    """Try each selector in the main page AND in every iframe."""
+    per_try = max(1500, timeout // (len(selectors) * 2))
+    for frame in [page] + [f for f in page.frames if f != page.main_frame]:
+        for sel in selectors:
+            try:
+                field = frame.locator(sel).first
+                field.wait_for(state="visible", timeout=per_try)
+                field.fill(value)
+                print(f"    {label} filled ({sel})")
+                return True
+            except Exception:
+                pass
     return False
 
 
@@ -181,12 +232,17 @@ def login(email, password, out_path, headless=True, skip_verify=False):
                 except Exception:
                     pass
 
+            # 2b. The login page first shows a "Log in" button; the email/password
+            #     window only appears after clicking it.
+            _open_login_form(page)
+
             # 3-4. Credentials
             print("  Filling credentials...")
             if not _fill_first(page, ['input[type="email"]', 'input[name="email"]', 'input[id="email"]',
                                       'input[placeholder*="email" i]', 'input[autocomplete="email"]',
                                       'input[autocomplete="username"]'], email, "email"):
                 print("ERROR: Could not find email field.")
+                _diagnose(page)
                 _save_debug(page, "debug_email.png")
                 return False
             time.sleep(0.5)

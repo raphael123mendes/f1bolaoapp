@@ -1,0 +1,62 @@
+name: F1 Fantasy Standings
+
+on:
+  # Race weekends: every 30 min, Saturday + Sunday, 03:00-22:00 UTC
+  schedule:
+    - cron: "*/30 3-22 * * 0,6"
+  # Manual run from the Actions tab (use this to test)
+  workflow_dispatch:
+
+# Never run two at once (avoids double login / double push)
+concurrency:
+  group: f1-standings
+  cancel-in-progress: false
+
+jobs:
+  standings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          pip install requests playwright
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+          playwright install --with-deps chromium
+
+      - name: Get fresh F1 cookie
+        env:
+          F1_EMAIL: ${{ secrets.F1_EMAIL }}
+          F1_PASSWORD: ${{ secrets.F1_PASSWORD }}
+        run: |
+          python bot/f1_login.py --out cookie.txt
+          COOKIE="$(cat cookie.txt)"
+          echo "::add-mask::$COOKIE"
+          echo "F1_COOKIE=$COOKIE" >> "$GITHUB_ENV"
+
+      - name: Debug secrets (lengths only)
+        env:
+          DATA_REPO_TOKEN: ${{ secrets.DATA_REPO_TOKEN }}
+        run: |
+          echo "F1_COOKIE       : ${#F1_COOKIE} chars"
+          if [ -z "$DATA_REPO_TOKEN" ]; then
+            echo "DATA_REPO_TOKEN : MISSING (add it under Settings > Secrets > Actions)"
+          else
+            echo "DATA_REPO_TOKEN : SET (${#DATA_REPO_TOKEN} chars)"
+          fi
+
+      - name: Run F1 standings
+        env:
+          DATA_REPO_TOKEN:  ${{ secrets.DATA_REPO_TOKEN }}
+          DATA_REPO_OWNER:  raphael123mendes
+          DATA_REPO_REPO:   f1bolaoapp
+          DATA_REPO_BRANCH: main
+        run: python f1_quick.py

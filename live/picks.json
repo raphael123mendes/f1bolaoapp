@@ -25338,7 +25338,7 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": -2.0,
+    "pick_points_gd": -1.0,
     "team_points_gd": 241,
     "price_this_race": null,
     "price_next_race": null
@@ -25404,7 +25404,7 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 5.0,
+    "pick_points_gd": 4.0,
     "team_points_gd": 241,
     "price_this_race": null,
     "price_next_race": null
@@ -25493,7 +25493,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 13.0,
-    "team_points_gd": 232,
+    "team_points_gd": 233,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25514,8 +25514,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": -2.0,
-    "team_points_gd": 232,
+    "pick_points_gd": -1.0,
+    "team_points_gd": 233,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25536,8 +25536,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 1.0,
-    "team_points_gd": 232,
+    "pick_points_gd": 2.0,
+    "team_points_gd": 233,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25559,7 +25559,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 90.0,
-    "team_points_gd": 232,
+    "team_points_gd": 233,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25580,8 +25580,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 5.0,
-    "team_points_gd": 232,
+    "pick_points_gd": 4.0,
+    "team_points_gd": 233,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25603,7 +25603,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 38.0,
-    "team_points_gd": 232,
+    "team_points_gd": 233,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25625,7 +25625,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 87.0,
-    "team_points_gd": 232,
+    "team_points_gd": 233,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25646,8 +25646,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": -2.0,
-    "team_points_gd": 230,
+    "pick_points_gd": -1.0,
+    "team_points_gd": 226,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25669,7 +25669,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 7.0,
-    "team_points_gd": 230,
+    "team_points_gd": 226,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25691,7 +25691,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 7.0,
-    "team_points_gd": 230,
+    "team_points_gd": 226,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25713,7 +25713,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 90.0,
-    "team_points_gd": 230,
+    "team_points_gd": 226,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25734,8 +25734,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 3.0,
-    "team_points_gd": 230,
+    "pick_points_gd": -2.0,
+    "team_points_gd": 226,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25757,7 +25757,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 87.0,
-    "team_points_gd": 230,
+    "team_points_gd": 226,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25779,7 +25779,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 38.0,
-    "team_points_gd": 230,
+    "team_points_gd": 226,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25789,7 +25789,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 6,
-    "race_rank": 4,
+    "race_rank": 3,
     "team_name": "Ixxtain",
     "user_name": "Raphael Stein",
     "cards_used": "",
@@ -25800,8 +25800,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": -2.0,
-    "team_points_gd": 224,
+    "pick_points_gd": -1.0,
+    "team_points_gd": 226,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25811,7 +25811,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 6,
-    "race_rank": 4,
+    "race_rank": 3,
     "team_name": "Ixxtain",
     "user_name": "Raphael Stein",
     "cards_used": "",
@@ -25822,8 +25822,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 1.0,
-    "team_points_gd": 224,
+    "pick_points_gd": 2.0,
+    "team_points_gd": 226,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25833,7 +25833,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 6,
-    "race_rank": 4,
+    "race_rank": 3,
     "team_name": "Ixxtain",
     "user_name": "Raphael Stein",
     "cards_used": "",
@@ -25845,7 +25845,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": -17.0,
-    "team_points_gd": 224,
+    "team_points_gd": 226,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25855,7 +25855,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 6,
-    "race_rank": 4,
+    "race_rank": 3,
     "team_name": "Ixxtain",
     "user_name": "Raphael Stein",
     "cards_used": "",
@@ -25867,7 +25867,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 90.0,
-    "team_points_gd": 224,
+    "team_points_gd": 226,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25877,7 +25877,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 6,
-    "race_rank": 4,
+    "race_rank": 3,
     "team_name": "Ixxtain",
     "user_name": "Raphael Stein",
     "cards_used": "",
@@ -25889,7 +25889,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 27.0,
-    "team_points_gd": 224,
+    "team_points_gd": 226,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25899,7 +25899,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 6,
-    "race_rank": 4,
+    "race_rank": 3,
     "team_name": "Ixxtain",
     "user_name": "Raphael Stein",
     "cards_used": "",
@@ -25911,7 +25911,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 87.0,
-    "team_points_gd": 224,
+    "team_points_gd": 226,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25921,7 +25921,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 6,
-    "race_rank": 4,
+    "race_rank": 3,
     "team_name": "Ixxtain",
     "user_name": "Raphael Stein",
     "cards_used": "",
@@ -25933,7 +25933,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 38.0,
-    "team_points_gd": 224,
+    "team_points_gd": 226,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25954,8 +25954,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": -1.0,
-    "team_points_gd": 216,
+    "pick_points_gd": 0.0,
+    "team_points_gd": 221,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25976,8 +25976,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 1.0,
-    "team_points_gd": 216,
+    "pick_points_gd": 2.0,
+    "team_points_gd": 221,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -25998,8 +25998,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 1.0,
-    "team_points_gd": 216,
+    "pick_points_gd": 2.0,
+    "team_points_gd": 221,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26021,7 +26021,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 90.0,
-    "team_points_gd": 216,
+    "team_points_gd": 221,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26042,8 +26042,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 0.0,
-    "team_points_gd": 216,
+    "pick_points_gd": 2.0,
+    "team_points_gd": 221,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26065,7 +26065,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 38.0,
-    "team_points_gd": 216,
+    "team_points_gd": 221,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26087,7 +26087,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 87.0,
-    "team_points_gd": 216,
+    "team_points_gd": 221,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26108,8 +26108,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": -2.0,
-    "team_points_gd": 195,
+    "pick_points_gd": -1.0,
+    "team_points_gd": 200,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26130,8 +26130,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 1.0,
-    "team_points_gd": 195,
+    "pick_points_gd": 2.0,
+    "team_points_gd": 200,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26153,7 +26153,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 7.0,
-    "team_points_gd": 195,
+    "team_points_gd": 200,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26175,7 +26175,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 45.0,
-    "team_points_gd": 195,
+    "team_points_gd": 200,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26196,8 +26196,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 0.0,
-    "team_points_gd": 195,
+    "pick_points_gd": 2.0,
+    "team_points_gd": 200,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26219,7 +26219,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 54.0,
-    "team_points_gd": 195,
+    "team_points_gd": 200,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26240,8 +26240,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 4.0,
-    "team_points_gd": 195,
+    "pick_points_gd": 6.0,
+    "team_points_gd": 200,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26263,7 +26263,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 87.0,
-    "team_points_gd": 195,
+    "team_points_gd": 200,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26285,7 +26285,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 7.0,
-    "team_points_gd": 188,
+    "team_points_gd": 187,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26307,7 +26307,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": -20.0,
-    "team_points_gd": 188,
+    "team_points_gd": 187,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26328,8 +26328,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 5.0,
-    "team_points_gd": 188,
+    "pick_points_gd": 4.0,
+    "team_points_gd": 187,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26351,7 +26351,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 54.0,
-    "team_points_gd": 188,
+    "team_points_gd": 187,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26373,7 +26373,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 1.0,
-    "team_points_gd": 188,
+    "team_points_gd": 187,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26395,7 +26395,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 54.0,
-    "team_points_gd": 188,
+    "team_points_gd": 187,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26417,7 +26417,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 87.0,
-    "team_points_gd": 188,
+    "team_points_gd": 187,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26438,8 +26438,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": -2.0,
-    "team_points_gd": 176,
+    "pick_points_gd": -1.0,
+    "team_points_gd": 177,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26461,7 +26461,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": -17.0,
-    "team_points_gd": 176,
+    "team_points_gd": 177,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26483,7 +26483,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 90.0,
-    "team_points_gd": 176,
+    "team_points_gd": 177,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26505,7 +26505,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": -16.0,
-    "team_points_gd": 176,
+    "team_points_gd": 177,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26527,7 +26527,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": -20.0,
-    "team_points_gd": 176,
+    "team_points_gd": 177,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26549,7 +26549,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 54.0,
-    "team_points_gd": 176,
+    "team_points_gd": 177,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26571,7 +26571,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 87.0,
-    "team_points_gd": 176,
+    "team_points_gd": 177,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26592,8 +26592,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": -2.0,
-    "team_points_gd": 162,
+    "pick_points_gd": -1.0,
+    "team_points_gd": 167,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26615,7 +26615,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": -17.0,
-    "team_points_gd": 162,
+    "team_points_gd": 167,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26637,7 +26637,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 90.0,
-    "team_points_gd": 162,
+    "team_points_gd": 167,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26658,8 +26658,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 0.0,
-    "team_points_gd": 162,
+    "pick_points_gd": 2.0,
+    "team_points_gd": 167,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26681,7 +26681,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 0.0,
-    "team_points_gd": 162,
+    "team_points_gd": 167,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26702,8 +26702,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 4.0,
-    "team_points_gd": 162,
+    "pick_points_gd": 6.0,
+    "team_points_gd": 167,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26725,7 +26725,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 87.0,
-    "team_points_gd": 162,
+    "team_points_gd": 167,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26747,7 +26747,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": -17.0,
-    "team_points_gd": 132,
+    "team_points_gd": 128,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26769,7 +26769,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 45.0,
-    "team_points_gd": 132,
+    "team_points_gd": 128,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26790,8 +26790,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 5.0,
-    "team_points_gd": 132,
+    "pick_points_gd": 4.0,
+    "team_points_gd": 128,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26813,7 +26813,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 38.0,
-    "team_points_gd": 132,
+    "team_points_gd": 128,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26834,8 +26834,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 3.0,
-    "team_points_gd": 132,
+    "pick_points_gd": -2.0,
+    "team_points_gd": 128,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26857,7 +26857,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 38.0,
-    "team_points_gd": 132,
+    "team_points_gd": 128,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26878,8 +26878,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 20.0,
-    "team_points_gd": 132,
+    "pick_points_gd": 22.0,
+    "team_points_gd": 128,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26901,7 +26901,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": -17.0,
-    "team_points_gd": 119,
+    "team_points_gd": 118,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26923,7 +26923,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 90.0,
-    "team_points_gd": 119,
+    "team_points_gd": 118,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26944,8 +26944,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 0.0,
-    "team_points_gd": 119,
+    "pick_points_gd": 2.0,
+    "team_points_gd": 118,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26967,7 +26967,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 1.0,
-    "team_points_gd": 119,
+    "team_points_gd": 118,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -26988,8 +26988,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 3.0,
-    "team_points_gd": 119,
+    "pick_points_gd": -2.0,
+    "team_points_gd": 118,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -27011,7 +27011,7 @@
     "is_megacap": false,
     "is_finalfix_out": false,
     "pick_points_gd": 38.0,
-    "team_points_gd": 119,
+    "team_points_gd": 118,
     "price_this_race": null,
     "price_next_race": null
   },
@@ -27032,8 +27032,8 @@
     "is_captain": false,
     "is_megacap": false,
     "is_finalfix_out": false,
-    "pick_points_gd": 4.0,
-    "team_points_gd": 119,
+    "pick_points_gd": 6.0,
+    "team_points_gd": 118,
     "price_this_race": null,
     "price_next_race": null
   }

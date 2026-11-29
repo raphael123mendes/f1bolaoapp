@@ -1,20 +1,20 @@
 {
   "gameday_id": "22",
   "session_type": "race",
-  "ranking_hash": "fb33f9396b99f62fac3bf5900253ceac",
+  "ranking_hash": "da3df29e53035cb3b5962745b051ca87",
   "scores": {
-    "Danilo Iglesias": 246,
-    "Vinicius Agostini": 238,
-    "Robson Jardim": 217,
-    "Raphael Stein": 204,
-    "Liberio Junior": 195,
-    "Rafael Dias": 183,
-    "Priscila Rigotto": 168,
+    "Danilo Iglesias": 241,
+    "Vinicius Agostini": 235,
+    "Robson Jardim": 215,
+    "Raphael Stein": 203,
+    "Liberio Junior": 191,
+    "Rafael Dias": 186,
+    "Priscila Rigotto": 173,
     "Fabio Mucci": 155,
-    "Guilherme Figueiredo": 121,
-    "Eduardo Santos Lima": 103,
-    "Ricardo Mucci": 67
+    "Guilherme Figueiredo": 122,
+    "Eduardo Santos Lima": 104,
+    "Ricardo Mucci": 72
   },
   "post_race_sent": false,
-  "saved_at": "2026-11-29T16:33:51.407185+00:00"
+  "saved_at": "2026-11-29T16:43:51.167285+00:00"
 }

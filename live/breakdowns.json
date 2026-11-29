@@ -36037,7 +36037,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36057,7 +36057,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 1,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36077,7 +36077,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
     "breakdown_points": 1,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36097,7 +36097,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 9,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36117,7 +36117,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 18,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36137,7 +36137,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Fastest lap",
     "breakdown_points": 10,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36157,7 +36157,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36177,7 +36177,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36196,8 +36196,8 @@
     "cap_multiplier": 1,
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
-    "breakdown_points": 2,
-    "pick_points_gd": 241
+    "breakdown_points": 3,
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36217,7 +36217,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36237,7 +36237,27 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 7,
+    "race_rank": 1,
+    "team_name": "qq um menos o Liberio",
+    "user_name": "Vinicius Agostini",
+    "pick_id": "121",
+    "pick_name": "S. Perez",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race position gained",
+    "breakdown_points": 3,
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36257,7 +36277,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 10,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36277,7 +36297,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 25,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36297,7 +36317,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 15,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36317,7 +36337,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36337,7 +36357,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 23,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36357,7 +36377,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position lost",
     "breakdown_points": -2,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36377,7 +36397,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 19,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36397,7 +36417,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36417,7 +36437,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 43,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36437,7 +36457,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Fastest lap",
     "breakdown_points": 10,
-    "pick_points_gd": 241
+    "pick_points_gd": 245
   },
   {
     "race_number": 22,
@@ -36457,7 +36477,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36477,7 +36497,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 1,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36497,7 +36517,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
     "breakdown_points": 1,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36517,7 +36537,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36537,7 +36557,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36556,8 +36576,8 @@
     "cap_multiplier": 1,
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
-    "breakdown_points": 1,
-    "pick_points_gd": 229
+    "breakdown_points": 2,
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36577,7 +36597,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 3,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36597,7 +36617,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36616,8 +36636,8 @@
     "cap_multiplier": 1,
     "no_neg_applied": false,
     "breakdown_category": "Race Position lost",
-    "breakdown_points": -13,
-    "pick_points_gd": 229
+    "breakdown_points": -10,
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36637,7 +36657,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 9,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36657,7 +36677,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 18,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36677,7 +36697,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Fastest lap",
     "breakdown_points": 10,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36697,7 +36717,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 10,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36717,7 +36737,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 25,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36737,7 +36757,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 19,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36757,7 +36777,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36777,7 +36797,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 43,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36797,7 +36817,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Fastest lap",
     "breakdown_points": 10,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36817,7 +36837,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 11,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36837,7 +36857,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36857,7 +36877,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 22,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36877,7 +36897,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
     "breakdown_points": 2,
-    "pick_points_gd": 229
+    "pick_points_gd": 234
   },
   {
     "race_number": 22,
@@ -36897,7 +36917,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -36917,7 +36937,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 1,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -36937,7 +36957,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
     "breakdown_points": 1,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -36957,7 +36977,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 6,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -36976,28 +36996,8 @@
     "cap_multiplier": 1,
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
-    "breakdown_points": 12,
-    "pick_points_gd": 223
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 2,
-    "race_rank": 3,
-    "team_name": "Liberius",
-    "user_name": "Liberio Junior",
-    "pick_id": "11032",
-    "pick_name": "I. Hadjar",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race position gained",
-    "breakdown_points": 1,
-    "pick_points_gd": 223
+    "breakdown_points": 10,
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37017,7 +37017,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37037,7 +37037,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37056,8 +37056,8 @@
     "cap_multiplier": 1,
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
-    "breakdown_points": 2,
-    "pick_points_gd": 223
+    "breakdown_points": 3,
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37077,7 +37077,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 9,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37097,7 +37097,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 18,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37117,7 +37117,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Fastest lap",
     "breakdown_points": 10,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37137,7 +37137,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37157,27 +37157,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 223
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 2,
-    "race_rank": 3,
-    "team_name": "Liberius",
-    "user_name": "Liberio Junior",
-    "pick_id": "18",
-    "pick_name": "P. Gasly",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position lost",
-    "breakdown_points": -1,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37197,7 +37177,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 19,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37217,7 +37197,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37237,7 +37217,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 43,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37257,7 +37237,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Fastest lap",
     "breakdown_points": 10,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37277,7 +37257,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 11,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37297,7 +37277,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37317,7 +37297,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 22,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37337,7 +37317,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
     "breakdown_points": 2,
-    "pick_points_gd": 223
+    "pick_points_gd": 222
   },
   {
     "race_number": 22,
@@ -37357,7 +37337,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37377,7 +37357,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37396,8 +37376,8 @@
     "cap_multiplier": 1,
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
-    "breakdown_points": 2,
-    "pick_points_gd": 203
+    "breakdown_points": 3,
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37417,7 +37397,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37437,7 +37417,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37456,8 +37436,8 @@
     "cap_multiplier": 1,
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
-    "breakdown_points": 2,
-    "pick_points_gd": 203
+    "breakdown_points": 3,
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37477,7 +37457,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37497,7 +37477,27 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 8,
+    "race_rank": 4,
+    "team_name": "Yas Bombs",
+    "user_name": "Danilo Iglesias",
+    "pick_id": "121",
+    "pick_name": "S. Perez",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race position gained",
+    "breakdown_points": 3,
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37517,7 +37517,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 10,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37537,7 +37537,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 25,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37557,7 +37557,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37577,7 +37577,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37596,8 +37596,8 @@
     "cap_multiplier": 1,
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
-    "breakdown_points": 1,
-    "pick_points_gd": 203
+    "breakdown_points": 2,
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37617,7 +37617,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 15,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37637,7 +37637,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37657,7 +37657,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 23,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37677,7 +37677,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position lost",
     "breakdown_points": -2,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37697,7 +37697,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 19,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37717,7 +37717,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37737,7 +37737,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 43,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37757,7 +37757,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Fastest lap",
     "breakdown_points": 10,
-    "pick_points_gd": 203
+    "pick_points_gd": 209
   },
   {
     "race_number": 22,
@@ -37777,7 +37777,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -37797,7 +37797,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 1,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -37817,7 +37817,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
     "breakdown_points": 1,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -37837,7 +37837,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -37857,7 +37857,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -37875,9 +37875,9 @@
     "is_megacap": false,
     "cap_multiplier": 1,
     "no_neg_applied": false,
-    "breakdown_category": "Race position gained",
-    "breakdown_points": 2,
-    "pick_points_gd": 201
+    "breakdown_category": "Race Position lost",
+    "breakdown_points": -7,
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -37897,7 +37897,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -37917,7 +37917,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -37936,8 +37936,8 @@
     "cap_multiplier": 1,
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
-    "breakdown_points": 2,
-    "pick_points_gd": 201
+    "breakdown_points": 3,
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -37957,7 +37957,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 9,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -37977,7 +37977,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 18,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -37997,7 +37997,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Fastest lap",
     "breakdown_points": 10,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -38017,7 +38017,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 1,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -38037,7 +38037,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 2,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -38057,7 +38057,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
     "breakdown_points": 1,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -38077,7 +38077,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 10,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -38097,7 +38097,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 25,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -38117,7 +38117,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 4,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -38137,7 +38137,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -38157,7 +38157,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 2,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -38176,8 +38176,8 @@
     "cap_multiplier": 1,
     "no_neg_applied": false,
     "breakdown_category": "Race Position lost",
-    "breakdown_points": -12,
-    "pick_points_gd": 201
+    "breakdown_points": -8,
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -38197,7 +38197,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 19,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -38217,7 +38217,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -38237,7 +38237,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 43,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -38257,7 +38257,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Fastest lap",
     "breakdown_points": 10,
-    "pick_points_gd": 201
+    "pick_points_gd": 206
   },
   {
     "race_number": 22,
@@ -38277,7 +38277,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 2,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38297,7 +38297,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 6,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38317,7 +38317,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
     "breakdown_points": 2,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38337,7 +38337,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38357,7 +38357,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 1,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38377,7 +38377,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
     "breakdown_points": 1,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38397,7 +38397,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38417,7 +38417,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38435,9 +38435,9 @@
     "is_megacap": false,
     "cap_multiplier": 1,
     "no_neg_applied": false,
-    "breakdown_category": "Race position gained",
-    "breakdown_points": 2,
-    "pick_points_gd": 197
+    "breakdown_category": "Race Position lost",
+    "breakdown_points": -7,
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38457,7 +38457,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 9,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38477,7 +38477,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 18,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38497,7 +38497,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Fastest lap",
     "breakdown_points": 10,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38517,7 +38517,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38537,7 +38537,27 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 4,
+    "race_rank": 6,
+    "team_name": "Fiat147",
+    "user_name": "Rafael Dias",
+    "pick_id": "121",
+    "pick_name": "S. Perez",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race position gained",
+    "breakdown_points": 3,
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38557,7 +38577,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 6,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38577,7 +38597,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38597,7 +38617,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 10,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38617,7 +38637,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
     "breakdown_points": 1,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38637,7 +38657,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 19,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38657,7 +38677,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38677,7 +38697,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 43,
-    "pick_points_gd": 197
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -38697,467 +38717,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Fastest lap",
     "breakdown_points": 10,
-    "pick_points_gd": 197
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "11",
-    "pick_name": "A. Albon",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 0,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "11",
-    "pick_name": "A. Albon",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 0,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "11",
-    "pick_name": "A. Albon",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position lost",
-    "breakdown_points": -1,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "11051",
-    "pick_name": "G. Bortoleto",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 0,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "11051",
-    "pick_name": "G. Bortoleto",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 0,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "11051",
-    "pick_name": "G. Bortoleto",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race position gained",
-    "breakdown_points": 2,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "111",
-    "pick_name": "N. Hulkenberg",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 0,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "111",
-    "pick_name": "N. Hulkenberg",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 0,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "111",
-    "pick_name": "N. Hulkenberg",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race position gained",
-    "breakdown_points": 1,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "11161",
-    "pick_name": "K. Antonelli",
-    "pick_type": "Driver",
-    "is_captain": true,
-    "is_megacap": false,
-    "cap_multiplier": 2,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 9,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "11161",
-    "pick_name": "K. Antonelli",
-    "pick_type": "Driver",
-    "is_captain": true,
-    "is_megacap": false,
-    "cap_multiplier": 2,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 18,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "11161",
-    "pick_name": "K. Antonelli",
-    "pick_type": "Driver",
-    "is_captain": true,
-    "is_megacap": false,
-    "cap_multiplier": 2,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Fastest lap",
-    "breakdown_points": 10,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "114",
-    "pick_name": "L. Lawson",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 1,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "114",
-    "pick_name": "L. Lawson",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 2,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "114",
-    "pick_name": "L. Lawson",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race position gained",
-    "breakdown_points": 1,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "25",
-    "pick_name": "Ferrari",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 6,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "25",
-    "pick_name": "Ferrari",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Both Driver Q3",
-    "breakdown_points": 10,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "25",
-    "pick_name": "Ferrari",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 10,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "25",
-    "pick_name": "Ferrari",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race position gained",
-    "breakdown_points": 1,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "28",
-    "pick_name": "Mercedes",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 19,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "28",
-    "pick_name": "Mercedes",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Both Driver Q3",
-    "breakdown_points": 10,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "28",
-    "pick_name": "Mercedes",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 43,
-    "pick_points_gd": 189
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 9,
-    "race_rank": 7,
-    "team_name": "Prisci Prisci",
-    "user_name": "Priscila Rigotto",
-    "pick_id": "28",
-    "pick_name": "Mercedes",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Fastest lap",
-    "breakdown_points": 10,
-    "pick_points_gd": 189
+    "pick_points_gd": 191
   },
   {
     "race_number": 22,
@@ -39165,7 +38725,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "11031",
@@ -39177,7 +38737,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39185,7 +38745,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "11031",
@@ -39197,7 +38757,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 1,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39205,7 +38765,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "11031",
@@ -39217,7 +38777,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
     "breakdown_points": 1,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39225,7 +38785,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "11149",
@@ -39237,7 +38797,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 3,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39245,7 +38805,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "11149",
@@ -39257,7 +38817,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39265,7 +38825,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "11149",
@@ -39276,8 +38836,8 @@
     "cap_multiplier": 1,
     "no_neg_applied": false,
     "breakdown_category": "Race Position lost",
-    "breakdown_points": -13,
-    "pick_points_gd": 180
+    "breakdown_points": -10,
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39285,7 +38845,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "11161",
@@ -39297,7 +38857,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 9,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39305,7 +38865,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "11161",
@@ -39317,7 +38877,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 18,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39325,7 +38885,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "11161",
@@ -39337,7 +38897,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Fastest lap",
     "breakdown_points": 10,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39345,7 +38905,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "11205",
@@ -39357,7 +38917,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39365,7 +38925,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "11205",
@@ -39377,7 +38937,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39385,7 +38945,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "11205",
@@ -39396,8 +38956,8 @@
     "cap_multiplier": 1,
     "no_neg_applied": false,
     "breakdown_category": "Race Position lost",
-    "breakdown_points": -16,
-    "pick_points_gd": 180
+    "breakdown_points": -15,
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39405,7 +38965,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "12",
@@ -39417,7 +38977,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39425,7 +38985,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "12",
@@ -39437,7 +38997,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39445,7 +39005,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "12",
@@ -39456,8 +39016,8 @@
     "cap_multiplier": 1,
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
-    "breakdown_points": 2,
-    "pick_points_gd": 180
+    "breakdown_points": 3,
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39465,7 +39025,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "27",
@@ -39477,7 +39037,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 15,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39485,7 +39045,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "27",
@@ -39497,7 +39057,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39505,7 +39065,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "27",
@@ -39517,7 +39077,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 23,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39525,7 +39085,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "27",
@@ -39537,7 +39097,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position lost",
     "breakdown_points": -2,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39545,7 +39105,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "28",
@@ -39557,7 +39117,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 19,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39565,7 +39125,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "28",
@@ -39577,7 +39137,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39585,7 +39145,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "28",
@@ -39597,7 +39157,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 43,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
@@ -39605,7 +39165,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 1,
-    "race_rank": 8,
+    "race_rank": 7,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "pick_id": "28",
@@ -39617,19 +39177,19 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Fastest lap",
     "breakdown_points": 10,
-    "pick_points_gd": 180
+    "pick_points_gd": 183
   },
   {
     "race_number": 22,
     "race_name": "Qatar Grand Prix",
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "11031",
-    "pick_name": "O. Bearman",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "11",
+    "pick_name": "A. Albon",
     "pick_type": "Driver",
     "is_captain": false,
     "is_megacap": false,
@@ -39637,79 +39197,19 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 156
+    "pick_points_gd": 181
   },
   {
     "race_number": 22,
     "race_name": "Qatar Grand Prix",
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "11031",
-    "pick_name": "O. Bearman",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 1,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "11031",
-    "pick_name": "O. Bearman",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race position gained",
-    "breakdown_points": 1,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "11149",
-    "pick_name": "A. Lindblad",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 3,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "11149",
-    "pick_name": "A. Lindblad",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "11",
+    "pick_name": "A. Albon",
     "pick_type": "Driver",
     "is_captain": false,
     "is_megacap": false,
@@ -39717,599 +39217,19 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 156
+    "pick_points_gd": 181
   },
   {
     "race_number": 22,
     "race_name": "Qatar Grand Prix",
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "11149",
-    "pick_name": "A. Lindblad",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position lost",
-    "breakdown_points": -13,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "11161",
-    "pick_name": "K. Antonelli",
-    "pick_type": "Driver",
-    "is_captain": true,
-    "is_megacap": false,
-    "cap_multiplier": 2,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 9,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "11161",
-    "pick_name": "K. Antonelli",
-    "pick_type": "Driver",
-    "is_captain": true,
-    "is_megacap": false,
-    "cap_multiplier": 2,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 18,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "11161",
-    "pick_name": "K. Antonelli",
-    "pick_type": "Driver",
-    "is_captain": true,
-    "is_megacap": false,
-    "cap_multiplier": 2,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Fastest lap",
-    "breakdown_points": 10,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "114",
-    "pick_name": "L. Lawson",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 1,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "114",
-    "pick_name": "L. Lawson",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 2,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "114",
-    "pick_name": "L. Lawson",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race position gained",
-    "breakdown_points": 1,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "2636",
-    "pick_name": "Racing Bulls",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 4,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "2636",
-    "pick_name": "Racing Bulls",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Both Driver Q3",
-    "breakdown_points": 10,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "2636",
-    "pick_name": "Racing Bulls",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 2,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "2636",
-    "pick_name": "Racing Bulls",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position lost",
-    "breakdown_points": -12,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "28",
-    "pick_name": "Mercedes",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 19,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "28",
-    "pick_name": "Mercedes",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Both Driver Q3",
-    "breakdown_points": 10,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "28",
-    "pick_name": "Mercedes",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 43,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 3,
-    "race_rank": 9,
-    "team_name": "Semi-aquatic-mammals",
-    "user_name": "Guilherme Figueiredo",
-    "pick_id": "28",
-    "pick_name": "Mercedes",
-    "pick_type": "Constructor",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Fastest lap",
-    "breakdown_points": 10,
-    "pick_points_gd": 156
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
-    "pick_id": "11149",
-    "pick_name": "A. Lindblad",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 3,
-    "pick_points_gd": 99
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
-    "pick_id": "11149",
-    "pick_name": "A. Lindblad",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 0,
-    "pick_points_gd": 99
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
-    "pick_id": "11149",
-    "pick_name": "A. Lindblad",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position lost",
-    "breakdown_points": -13,
-    "pick_points_gd": 99
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
-    "pick_id": "11161",
-    "pick_name": "K. Antonelli",
-    "pick_type": "Driver",
-    "is_captain": true,
-    "is_megacap": false,
-    "cap_multiplier": 2,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 9,
-    "pick_points_gd": 99
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
-    "pick_id": "11161",
-    "pick_name": "K. Antonelli",
-    "pick_type": "Driver",
-    "is_captain": true,
-    "is_megacap": false,
-    "cap_multiplier": 2,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 18,
-    "pick_points_gd": 99
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
-    "pick_id": "11161",
-    "pick_name": "K. Antonelli",
-    "pick_type": "Driver",
-    "is_captain": true,
-    "is_megacap": false,
-    "cap_multiplier": 2,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Fastest lap",
-    "breakdown_points": 10,
-    "pick_points_gd": 99
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
-    "pick_id": "114",
-    "pick_name": "L. Lawson",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 1,
-    "pick_points_gd": 99
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
-    "pick_id": "114",
-    "pick_name": "L. Lawson",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 2,
-    "pick_points_gd": 99
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
-    "pick_id": "114",
-    "pick_name": "L. Lawson",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race position gained",
-    "breakdown_points": 1,
-    "pick_points_gd": 99
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
-    "pick_id": "125",
-    "pick_name": "C. Sainz",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 0,
-    "pick_points_gd": 99
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
-    "pick_id": "125",
-    "pick_name": "C. Sainz",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 0,
-    "pick_points_gd": 99
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
-    "pick_id": "125",
-    "pick_name": "C. Sainz",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race position gained",
-    "breakdown_points": 1,
-    "pick_points_gd": 99
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
-    "pick_id": "18",
-    "pick_name": "P. Gasly",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Qualifying Position",
-    "breakdown_points": 0,
-    "pick_points_gd": 99
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
-    "pick_id": "18",
-    "pick_name": "P. Gasly",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position",
-    "breakdown_points": 0,
-    "pick_points_gd": 99
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
-    "pick_id": "18",
-    "pick_name": "P. Gasly",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "11",
+    "pick_name": "A. Albon",
     "pick_type": "Driver",
     "is_captain": false,
     "is_megacap": false,
@@ -40317,17 +39237,257 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position lost",
     "breakdown_points": -1,
-    "pick_points_gd": 99
+    "pick_points_gd": 181
   },
   {
     "race_number": 22,
     "race_name": "Qatar Grand Prix",
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "11051",
+    "pick_name": "G. Bortoleto",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 0,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "11051",
+    "pick_name": "G. Bortoleto",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 0,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "11051",
+    "pick_name": "G. Bortoleto",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position lost",
+    "breakdown_points": -7,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "111",
+    "pick_name": "N. Hulkenberg",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 0,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "111",
+    "pick_name": "N. Hulkenberg",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 0,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "111",
+    "pick_name": "N. Hulkenberg",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race position gained",
+    "breakdown_points": 2,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "11161",
+    "pick_name": "K. Antonelli",
+    "pick_type": "Driver",
+    "is_captain": true,
+    "is_megacap": false,
+    "cap_multiplier": 2,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 9,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "11161",
+    "pick_name": "K. Antonelli",
+    "pick_type": "Driver",
+    "is_captain": true,
+    "is_megacap": false,
+    "cap_multiplier": 2,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 18,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "11161",
+    "pick_name": "K. Antonelli",
+    "pick_type": "Driver",
+    "is_captain": true,
+    "is_megacap": false,
+    "cap_multiplier": 2,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Fastest lap",
+    "breakdown_points": 10,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "114",
+    "pick_name": "L. Lawson",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 1,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "114",
+    "pick_name": "L. Lawson",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 2,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "114",
+    "pick_name": "L. Lawson",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race position gained",
+    "breakdown_points": 1,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
     "pick_id": "25",
     "pick_name": "Ferrari",
     "pick_type": "Constructor",
@@ -40337,17 +39497,17 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 6,
-    "pick_points_gd": 99
+    "pick_points_gd": 181
   },
   {
     "race_number": 22,
     "race_name": "Qatar Grand Prix",
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
     "pick_id": "25",
     "pick_name": "Ferrari",
     "pick_type": "Constructor",
@@ -40357,17 +39517,17 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 99
+    "pick_points_gd": 181
   },
   {
     "race_number": 22,
     "race_name": "Qatar Grand Prix",
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
     "pick_id": "25",
     "pick_name": "Ferrari",
     "pick_type": "Constructor",
@@ -40377,17 +39537,17 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 10,
-    "pick_points_gd": 99
+    "pick_points_gd": 181
   },
   {
     "race_number": 22,
     "race_name": "Qatar Grand Prix",
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
     "pick_id": "25",
     "pick_name": "Ferrari",
     "pick_type": "Constructor",
@@ -40397,17 +39557,337 @@
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
     "breakdown_points": 1,
-    "pick_points_gd": 99
+    "pick_points_gd": 181
   },
   {
     "race_number": 22,
     "race_name": "Qatar Grand Prix",
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "28",
+    "pick_name": "Mercedes",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 19,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "28",
+    "pick_name": "Mercedes",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Both Driver Q3",
+    "breakdown_points": 10,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "28",
+    "pick_name": "Mercedes",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 43,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 9,
+    "race_rank": 8,
+    "team_name": "Prisci Prisci",
+    "user_name": "Priscila Rigotto",
+    "pick_id": "28",
+    "pick_name": "Mercedes",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Fastest lap",
+    "breakdown_points": 10,
+    "pick_points_gd": 181
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "11031",
+    "pick_name": "O. Bearman",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 0,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "11031",
+    "pick_name": "O. Bearman",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 1,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "11031",
+    "pick_name": "O. Bearman",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race position gained",
+    "breakdown_points": 1,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "11149",
+    "pick_name": "A. Lindblad",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 3,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "11149",
+    "pick_name": "A. Lindblad",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 0,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "11149",
+    "pick_name": "A. Lindblad",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position lost",
+    "breakdown_points": -10,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "11161",
+    "pick_name": "K. Antonelli",
+    "pick_type": "Driver",
+    "is_captain": true,
+    "is_megacap": false,
+    "cap_multiplier": 2,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 9,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "11161",
+    "pick_name": "K. Antonelli",
+    "pick_type": "Driver",
+    "is_captain": true,
+    "is_megacap": false,
+    "cap_multiplier": 2,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 18,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "11161",
+    "pick_name": "K. Antonelli",
+    "pick_type": "Driver",
+    "is_captain": true,
+    "is_megacap": false,
+    "cap_multiplier": 2,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Fastest lap",
+    "breakdown_points": 10,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "114",
+    "pick_name": "L. Lawson",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 1,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "114",
+    "pick_name": "L. Lawson",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 2,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "114",
+    "pick_name": "L. Lawson",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race position gained",
+    "breakdown_points": 1,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
     "pick_id": "2636",
     "pick_name": "Racing Bulls",
     "pick_type": "Constructor",
@@ -40417,17 +39897,17 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 4,
-    "pick_points_gd": 99
+    "pick_points_gd": 164
   },
   {
     "race_number": 22,
     "race_name": "Qatar Grand Prix",
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
     "pick_id": "2636",
     "pick_name": "Racing Bulls",
     "pick_type": "Constructor",
@@ -40437,17 +39917,17 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 99
+    "pick_points_gd": 164
   },
   {
     "race_number": 22,
     "race_name": "Qatar Grand Prix",
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
     "pick_id": "2636",
     "pick_name": "Racing Bulls",
     "pick_type": "Constructor",
@@ -40457,17 +39937,17 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 2,
-    "pick_points_gd": 99
+    "pick_points_gd": 164
   },
   {
     "race_number": 22,
     "race_name": "Qatar Grand Prix",
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
-    "season_rank": 11,
-    "race_rank": 10,
-    "team_name": "Mucci_Senior",
-    "user_name": "Ricardo Mucci",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
     "pick_id": "2636",
     "pick_name": "Racing Bulls",
     "pick_type": "Constructor",
@@ -40476,8 +39956,88 @@
     "cap_multiplier": 1,
     "no_neg_applied": false,
     "breakdown_category": "Race Position lost",
-    "breakdown_points": -12,
-    "pick_points_gd": 99
+    "breakdown_points": -8,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "28",
+    "pick_name": "Mercedes",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 19,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "28",
+    "pick_name": "Mercedes",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Both Driver Q3",
+    "breakdown_points": 10,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "28",
+    "pick_name": "Mercedes",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 43,
+    "pick_points_gd": 164
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 3,
+    "race_rank": 9,
+    "team_name": "Semi-aquatic-mammals",
+    "user_name": "Guilherme Figueiredo",
+    "pick_id": "28",
+    "pick_name": "Mercedes",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Fastest lap",
+    "breakdown_points": 10,
+    "pick_points_gd": 164
   },
   {
     "race_number": 22,
@@ -40485,7 +40045,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "11149",
@@ -40497,7 +40057,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 3,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40505,7 +40065,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "11149",
@@ -40517,7 +40077,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40525,7 +40085,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "11149",
@@ -40536,8 +40096,8 @@
     "cap_multiplier": 1,
     "no_neg_applied": false,
     "breakdown_category": "Race Position lost",
-    "breakdown_points": -13,
-    "pick_points_gd": 91
+    "breakdown_points": -10,
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40545,7 +40105,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "11161",
@@ -40557,7 +40117,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 9,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40565,7 +40125,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "11161",
@@ -40577,7 +40137,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 18,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40585,7 +40145,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "11161",
@@ -40597,7 +40157,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Fastest lap",
     "breakdown_points": 10,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40605,7 +40165,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "121",
@@ -40617,7 +40177,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40625,7 +40185,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "121",
@@ -40637,7 +40197,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40645,7 +40205,27 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
+    "team_name": "Edu Lima",
+    "user_name": "Eduardo Santos Lima",
+    "pick_id": "121",
+    "pick_name": "S. Perez",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race position gained",
+    "breakdown_points": 3,
+    "pick_points_gd": 112
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 10,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "131",
@@ -40657,7 +40237,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 5,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40665,7 +40245,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "131",
@@ -40676,8 +40256,8 @@
     "cap_multiplier": 2,
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
-    "breakdown_points": 10,
-    "pick_points_gd": 91
+    "breakdown_points": 12,
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40685,7 +40265,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "131",
@@ -40696,8 +40276,8 @@
     "cap_multiplier": 2,
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
-    "breakdown_points": 1,
-    "pick_points_gd": 91
+    "breakdown_points": 2,
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40705,7 +40285,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "18",
@@ -40717,7 +40297,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40725,7 +40305,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "18",
@@ -40737,7 +40317,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40745,27 +40325,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
-    "team_name": "Edu Lima",
-    "user_name": "Eduardo Santos Lima",
-    "pick_id": "18",
-    "pick_name": "P. Gasly",
-    "pick_type": "Driver",
-    "is_captain": false,
-    "is_megacap": false,
-    "cap_multiplier": 1,
-    "no_neg_applied": false,
-    "breakdown_category": "Race Position lost",
-    "breakdown_points": -1,
-    "pick_points_gd": 91
-  },
-  {
-    "race_number": 22,
-    "race_name": "Qatar Grand Prix",
-    "race_flag": "🇶🇦",
-    "race_date": "2026-11-29",
-    "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "25",
@@ -40777,7 +40337,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 6,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40785,7 +40345,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "25",
@@ -40797,7 +40357,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q3",
     "breakdown_points": 10,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40805,7 +40365,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "25",
@@ -40817,7 +40377,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 10,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40825,7 +40385,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "25",
@@ -40837,7 +40397,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race position gained",
     "breakdown_points": 1,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40845,7 +40405,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "2640",
@@ -40857,7 +40417,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Both Driver Q2",
     "breakdown_points": 3,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40865,7 +40425,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "2640",
@@ -40877,7 +40437,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Qualifying Position",
     "breakdown_points": 0,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40885,7 +40445,47 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
+    "team_name": "Edu Lima",
+    "user_name": "Eduardo Santos Lima",
+    "pick_id": "2640",
+    "pick_name": "Audi",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Fastest Pitstop",
+    "breakdown_points": 10,
+    "pick_points_gd": 112
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 10,
+    "race_rank": 10,
+    "team_name": "Edu Lima",
+    "user_name": "Eduardo Santos Lima",
+    "pick_id": "2640",
+    "pick_name": "Audi",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "2nd Fastest Pitstop",
+    "breakdown_points": 5,
+    "pick_points_gd": 112
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 10,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "2640",
@@ -40897,7 +40497,7 @@
     "no_neg_applied": false,
     "breakdown_category": "Race Position",
     "breakdown_points": 0,
-    "pick_points_gd": 91
+    "pick_points_gd": 112
   },
   {
     "race_number": 22,
@@ -40905,7 +40505,7 @@
     "race_flag": "🇶🇦",
     "race_date": "2026-11-29",
     "season_rank": 10,
-    "race_rank": 11,
+    "race_rank": 10,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "pick_id": "2640",
@@ -40915,8 +40515,448 @@
     "is_megacap": false,
     "cap_multiplier": 1,
     "no_neg_applied": false,
-    "breakdown_category": "Race position gained",
+    "breakdown_category": "Race Position lost",
+    "breakdown_points": -5,
+    "pick_points_gd": 112
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "11149",
+    "pick_name": "A. Lindblad",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
     "breakdown_points": 3,
-    "pick_points_gd": 91
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "11149",
+    "pick_name": "A. Lindblad",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 0,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "11149",
+    "pick_name": "A. Lindblad",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position lost",
+    "breakdown_points": -10,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "11161",
+    "pick_name": "K. Antonelli",
+    "pick_type": "Driver",
+    "is_captain": true,
+    "is_megacap": false,
+    "cap_multiplier": 2,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 9,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "11161",
+    "pick_name": "K. Antonelli",
+    "pick_type": "Driver",
+    "is_captain": true,
+    "is_megacap": false,
+    "cap_multiplier": 2,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 18,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "11161",
+    "pick_name": "K. Antonelli",
+    "pick_type": "Driver",
+    "is_captain": true,
+    "is_megacap": false,
+    "cap_multiplier": 2,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Fastest lap",
+    "breakdown_points": 10,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "114",
+    "pick_name": "L. Lawson",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 1,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "114",
+    "pick_name": "L. Lawson",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 2,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "114",
+    "pick_name": "L. Lawson",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race position gained",
+    "breakdown_points": 1,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "125",
+    "pick_name": "C. Sainz",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 0,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "125",
+    "pick_name": "C. Sainz",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 0,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "125",
+    "pick_name": "C. Sainz",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race position gained",
+    "breakdown_points": 2,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "18",
+    "pick_name": "P. Gasly",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 0,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "18",
+    "pick_name": "P. Gasly",
+    "pick_type": "Driver",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 0,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "25",
+    "pick_name": "Ferrari",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 6,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "25",
+    "pick_name": "Ferrari",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Both Driver Q3",
+    "breakdown_points": 10,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "25",
+    "pick_name": "Ferrari",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 10,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "25",
+    "pick_name": "Ferrari",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race position gained",
+    "breakdown_points": 1,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "2636",
+    "pick_name": "Racing Bulls",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Qualifying Position",
+    "breakdown_points": 4,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "2636",
+    "pick_name": "Racing Bulls",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Both Driver Q3",
+    "breakdown_points": 10,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "2636",
+    "pick_name": "Racing Bulls",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position",
+    "breakdown_points": 2,
+    "pick_points_gd": 109
+  },
+  {
+    "race_number": 22,
+    "race_name": "Qatar Grand Prix",
+    "race_flag": "🇶🇦",
+    "race_date": "2026-11-29",
+    "season_rank": 11,
+    "race_rank": 11,
+    "team_name": "Mucci_Senior",
+    "user_name": "Ricardo Mucci",
+    "pick_id": "2636",
+    "pick_name": "Racing Bulls",
+    "pick_type": "Constructor",
+    "is_captain": false,
+    "is_megacap": false,
+    "cap_multiplier": 1,
+    "no_neg_applied": false,
+    "breakdown_category": "Race Position lost",
+    "breakdown_points": -8,
+    "pick_points_gd": 109
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:20:48.979462+00:00",
+  "updated_at": "2026-12-05T14:03:21.468624+00:00",
   "total_rows": 220,
   "races_covered": [
     1,
@@ -9534,7 +9534,7 @@
       "ov_points": 5942.0,
       "gd_points": 255.0,
       "ov_rank": 2310,
-      "gd_rank": 44472,
+      "gd_rank": 46188,
       "picks": [
         "11032",
         "11161",
@@ -9558,7 +9558,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": false,
-      "fetched_at": "2026-11-30T02:20:44.732367+00:00"
+      "fetched_at": "2026-12-05T14:03:16.660410+00:00"
     },
     {
       "user_guid": "af5b6c4a-11b7-11f1-a6ba-3bae984dbbac-0-34875001",
@@ -9573,8 +9573,8 @@
       "budget": 1.5,
       "ov_points": 5800.0,
       "gd_points": 261.0,
-      "ov_rank": 5895,
-      "gd_rank": 36768,
+      "ov_rank": 5899,
+      "gd_rank": 37954,
       "picks": [
         "11149",
         "11161",
@@ -9598,7 +9598,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": false,
-      "fetched_at": "2026-11-30T02:20:43.443750+00:00"
+      "fetched_at": "2026-12-05T14:03:14.993376+00:00"
     },
     {
       "user_guid": "7f6dff66-11fd-11f1-bed2-d5a4efa941d4-0-178877659",
@@ -9613,8 +9613,8 @@
       "budget": 1.2,
       "ov_points": 5574.0,
       "gd_points": 268.0,
-      "ov_rank": 15954,
-      "gd_rank": 28530,
+      "ov_rank": 15980,
+      "gd_rank": 29264,
       "picks": [
         "11161",
         "121",
@@ -9638,7 +9638,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": false,
-      "fetched_at": "2026-11-30T02:20:42.872884+00:00"
+      "fetched_at": "2026-12-05T14:03:14.415495+00:00"
     },
     {
       "user_guid": "23694378-196a-11f1-95f5-bf4745e2ae8a-0-190698143",
@@ -9651,10 +9651,10 @@
       "race_date": "2026-11-29",
       "team_value": 134.6,
       "budget": 0.8,
-      "ov_points": 5456.0,
-      "gd_points": 228.0,
-      "ov_rank": 23337,
-      "gd_rank": 138956,
+      "ov_points": 5466.0,
+      "gd_points": 238.0,
+      "ov_rank": 22703,
+      "gd_rank": 101092,
       "picks": [
         "124",
         "11161",
@@ -9680,7 +9680,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": false,
-      "fetched_at": "2026-11-30T02:20:46.003801+00:00"
+      "fetched_at": "2026-12-05T14:03:18.072233+00:00"
     },
     {
       "user_guid": "0b3f0038-1368-11f1-a688-fd3d4158bf79-0-35279052",
@@ -9695,8 +9695,8 @@
       "budget": 0.3,
       "ov_points": 5262.0,
       "gd_points": 205.0,
-      "ov_rank": 40313,
-      "gd_rank": 265853,
+      "ov_rank": 40422,
+      "gd_rank": 296841,
       "picks": [
         "11161",
         "11149",
@@ -9720,7 +9720,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": false,
-      "fetched_at": "2026-11-30T02:20:47.125610+00:00"
+      "fetched_at": "2026-12-05T14:03:19.486306+00:00"
     },
     {
       "user_guid": "6cbc08a2-1844-11f1-a808-cb32621ceb82-0-34753001",
@@ -9735,8 +9735,8 @@
       "budget": 0.4,
       "ov_points": 5149.0,
       "gd_points": 212.0,
-      "ov_rank": 53719,
-      "gd_rank": 223117,
+      "ov_rank": 53913,
+      "gd_rank": 245622,
       "picks": [
         "124",
         "11059",
@@ -9760,7 +9760,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": false,
-      "fetched_at": "2026-11-30T02:20:46.568031+00:00"
+      "fetched_at": "2026-12-05T14:03:18.907258+00:00"
     },
     {
       "user_guid": "0f3b086c-1381-11f1-8199-6735aa542fc4-0-179110003",
@@ -9775,8 +9775,8 @@
       "budget": 3.4,
       "ov_points": 5145.0,
       "gd_points": 254.0,
-      "ov_rank": 54245,
-      "gd_rank": 47034,
+      "ov_rank": 54434,
+      "gd_rank": 48929,
       "picks": [
         "111",
         "11051",
@@ -9800,7 +9800,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": false,
-      "fetched_at": "2026-11-30T02:20:45.276927+00:00"
+      "fetched_at": "2026-12-05T14:03:17.493520+00:00"
     },
     {
       "user_guid": "2165dde2-11b9-11f1-94eb-47ffa4421334-0-178889519",
@@ -9815,8 +9815,8 @@
       "budget": 0.2,
       "ov_points": 5024.0,
       "gd_points": 260.0,
-      "ov_rank": 72438,
-      "gd_rank": 37957,
+      "ov_rank": 72813,
+      "gd_rank": 39186,
       "picks": [
         "110",
         "11161",
@@ -9840,7 +9840,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": false,
-      "fetched_at": "2026-11-30T02:20:44.163465+00:00"
+      "fetched_at": "2026-12-05T14:03:15.826447+00:00"
     },
     {
       "user_guid": "d16d9b66-1840-11f1-8fd8-f70cd60e50e6-0-202971566",
@@ -9853,10 +9853,10 @@
       "race_date": "2026-11-29",
       "team_value": 116.2,
       "budget": 0.6,
-      "ov_points": 4495.0,
-      "gd_points": 174.0,
-      "ov_rank": 213571,
-      "gd_rank": 610107,
+      "ov_points": 4505.0,
+      "gd_points": 184.0,
+      "ov_rank": 211937,
+      "gd_rank": 522965,
       "picks": [
         "11149",
         "114",
@@ -9880,7 +9880,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": false,
-      "fetched_at": "2026-11-30T02:20:47.676470+00:00"
+      "fetched_at": "2026-12-05T14:03:20.070680+00:00"
     },
     {
       "user_guid": "7f451c50-11bb-11f1-89ff-6508e30e59f0-0-34802661",
@@ -9893,10 +9893,10 @@
       "race_date": "2026-11-29",
       "team_value": 114.5,
       "budget": 7.6,
-      "ov_points": 4309.0,
-      "gd_points": 155.0,
-      "ov_rank": 315133,
-      "gd_rank": 942181,
+      "ov_points": 4319.0,
+      "gd_points": 165.0,
+      "ov_rank": 312479,
+      "gd_rank": 824363,
       "picks": [
         "11161",
         "18",
@@ -9920,7 +9920,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": false,
-      "fetched_at": "2026-11-30T02:20:48.779186+00:00"
+      "fetched_at": "2026-12-05T14:03:20.687952+00:00"
     },
     {
       "user_guid": "88597cc6-190b-11f1-aa99-f79ef14ce400-0-45799881",
@@ -9935,8 +9935,8 @@
       "budget": 0.0,
       "ov_points": 3678.0,
       "gd_points": 157.0,
-      "ov_rank": 894255,
-      "gd_rank": 901965,
+      "ov_rank": 898751,
+      "gd_rank": 970002,
       "picks": [
         "131",
         "11161",
@@ -9960,7 +9960,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": false,
-      "fetched_at": "2026-11-30T02:20:48.230004+00:00"
+      "fetched_at": "2026-12-05T14:03:21.268340+00:00"
     }
   ]
 }

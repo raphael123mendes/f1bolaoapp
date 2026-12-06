@@ -1,8 +1,8 @@
 {
   "race_number": 23,
   "meeting_name": "Abu Dhabi Grand Prix",
-  "session": "Qualifying",
-  "phase": "Final",
-  "final": true,
-  "updated_utc": "2026-12-05T15:51:58Z"
+  "session": "Race",
+  "phase": "~Lap 1",
+  "final": false,
+  "updated_utc": "2026-12-06T13:00:00Z"
 }

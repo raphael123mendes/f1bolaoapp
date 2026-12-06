@@ -11,7 +11,7 @@
     "team_name": "Liberius",
     "user_name": "Liberio Junior",
     "total_points": 6026.0,
-    "gd_points": 136.0,
+    "gd_points": 157.0,
     "budget_remaining": 0.6,
     "team_value": 136.9,
     "cards_used": [],
@@ -42,11 +42,11 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 19,
+        "points_gd": 23,
         "breakdown": [
           "Qualifying Position: +9",
-          "Race Position: +12",
-          "Race Position lost: -2"
+          "Race Position: +15",
+          "Race Position lost: -1"
         ]
       },
       {
@@ -81,10 +81,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": null,
+        "points_gd": 1,
         "breakdown": [
           "Qualifying Position: +0",
-          "Race Position: +0"
+          "Race Position: +0",
+          "Race position gained: +1"
         ]
       },
       {
@@ -93,13 +94,13 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 50,
+        "points_gd": 54,
         "breakdown": [
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
           "Fastest Pitstop: +5",
-          "Race Position: +22",
-          "Race Position lost: -4"
+          "Race Position: +25",
+          "Race Position lost: -3"
         ]
       },
       {
@@ -108,14 +109,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 56,
+        "points_gd": 64,
         "breakdown": [
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
           "Fastest Pitstop: +2",
-          "Race Position: +22",
+          "Race Position: +29",
           "Race Fastest lap: +10",
-          "Race Position lost: -5"
+          "Race Position lost: -4"
         ]
       }
     ]
@@ -127,12 +128,12 @@
     "race_date": "2026-12-06",
     "rank": 2,
     "overall_rank": 2,
-    "live_gd_rank": 4,
+    "live_gd_rank": 5,
     "rank_change": 0,
     "team_name": "Ixxtain",
     "user_name": "Raphael Stein",
     "total_points": 5865.0,
-    "gd_points": 182.0,
+    "gd_points": 165.0,
     "budget_remaining": 3.0,
     "team_value": 142.1,
     "cards_used": [],
@@ -163,11 +164,11 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 23,
+        "points_gd": 19,
         "breakdown": [
           "Qualifying Position: +4",
-          "Race Position: +15",
-          "Race position gained: +4"
+          "Race Position: +12",
+          "Race position gained: +3"
         ]
       },
       {
@@ -202,10 +203,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": null,
+        "points_gd": -1,
         "breakdown": [
           "Qualifying Position: +0",
-          "Race Position: +0"
+          "Race Position: +0",
+          "Race Position lost: -1"
         ]
       },
       {
@@ -214,13 +216,13 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 50,
+        "points_gd": 54,
         "breakdown": [
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
           "Fastest Pitstop: +5",
-          "Race Position: +22",
-          "Race Position lost: -4"
+          "Race Position: +25",
+          "Race Position lost: -3"
         ]
       },
       {
@@ -229,13 +231,13 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 78,
+        "points_gd": 66,
         "breakdown": [
           "Qualifying Position: +10",
           "Both Driver Q3: +10",
           "Fastest Pitstop: +10",
-          "Race Position: +40",
-          "Race position gained: +8"
+          "Race Position: +30",
+          "Race position gained: +6"
         ]
       }
     ]
@@ -252,7 +254,7 @@
     "team_name": "torcida do Liberio",
     "user_name": "Vinicius Agostini",
     "total_points": 5643.0,
-    "gd_points": 186.0,
+    "gd_points": 184.0,
     "budget_remaining": 3.0,
     "team_value": 132.9,
     "cards_used": [
@@ -272,12 +274,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 37,
+        "points_gd": 45,
         "breakdown": [
           "Qualifying Position: +7",
-          "Race Position: +18",
+          "Race Position: +25",
           "Race Fastest lap: +10",
-          "Race position gained: +2"
+          "Race position gained: +3"
         ]
       },
       {
@@ -299,11 +301,10 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 1,
+        "points_gd": null,
         "breakdown": [
           "Qualifying Position: +0",
-          "Race Position: +0",
-          "Race position gained: +1"
+          "Race Position: +0"
         ]
       },
       {
@@ -325,11 +326,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 4,
+        "points_gd": 3,
         "breakdown": [
           "Qualifying Position: +0",
           "Race Position: +0",
-          "Race position gained: +4"
+          "Race position gained: +3"
         ]
       },
       {
@@ -338,13 +339,13 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 50,
+        "points_gd": 54,
         "breakdown": [
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
           "Fastest Pitstop: +5",
-          "Race Position: +22",
-          "Race Position lost: -4"
+          "Race Position: +25",
+          "Race Position lost: -3"
         ]
       },
       {
@@ -353,13 +354,13 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 78,
+        "points_gd": 66,
         "breakdown": [
           "Qualifying Position: +10",
           "Both Driver Q3: +10",
           "Fastest Pitstop: +10",
-          "Race Position: +40",
-          "Race position gained: +8"
+          "Race Position: +30",
+          "Race position gained: +6"
         ]
       },
       {
@@ -368,11 +369,11 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 19,
+        "points_gd": 23,
         "breakdown": [
           "Qualifying Position: +9",
-          "Race Position: +12",
-          "Race Position lost: -2"
+          "Race Position: +15",
+          "Race Position lost: -1"
         ]
       }
     ]
@@ -384,12 +385,12 @@
     "race_date": "2026-12-06",
     "rank": 4,
     "overall_rank": 4,
-    "live_gd_rank": 5,
+    "live_gd_rank": 4,
     "rank_change": 0,
     "team_name": "CarretaFuracao",
     "user_name": "Robson Jardim",
     "total_points": 5532.0,
-    "gd_points": 168.0,
+    "gd_points": 169.0,
     "budget_remaining": 3.7,
     "team_value": 133.4,
     "cards_used": [],
@@ -420,11 +421,11 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 19,
+        "points_gd": 23,
         "breakdown": [
           "Qualifying Position: +9",
-          "Race Position: +12",
-          "Race Position lost: -2"
+          "Race Position: +15",
+          "Race Position lost: -1"
         ]
       },
       {
@@ -458,10 +459,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": null,
+        "points_gd": 1,
         "breakdown": [
           "Qualifying Position: +0",
-          "Race Position: +0"
+          "Race Position: +0",
+          "Race position gained: +1"
         ]
       },
       {
@@ -470,13 +472,13 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 78,
+        "points_gd": 66,
         "breakdown": [
           "Qualifying Position: +10",
           "Both Driver Q3: +10",
           "Fastest Pitstop: +10",
-          "Race Position: +40",
-          "Race position gained: +8"
+          "Race Position: +30",
+          "Race position gained: +6"
         ]
       },
       {
@@ -485,13 +487,13 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 50,
+        "points_gd": 54,
         "breakdown": [
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
           "Fastest Pitstop: +5",
-          "Race Position: +22",
-          "Race Position lost: -4"
+          "Race Position: +25",
+          "Race Position lost: -3"
         ]
       }
     ]
@@ -508,7 +510,7 @@
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
     "total_points": 5329.0,
-    "gd_points": 163.0,
+    "gd_points": 164.0,
     "budget_remaining": 0.3,
     "team_value": 116.9,
     "cards_used": [],
@@ -526,11 +528,11 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 19,
+        "points_gd": 23,
         "breakdown": [
           "Qualifying Position: +9",
-          "Race Position: +12",
-          "Race Position lost: -2"
+          "Race Position: +15",
+          "Race Position lost: -1"
         ]
       },
       {
@@ -552,11 +554,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 4,
+        "points_gd": 3,
         "breakdown": [
           "Qualifying Position: +0",
           "Race Position: +0",
-          "Race position gained: +4"
+          "Race position gained: +3"
         ]
       },
       {
@@ -578,11 +580,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 1,
+        "points_gd": 3,
         "breakdown": [
           "Qualifying Position: +0",
           "Race Position: +0",
-          "Race position gained: +1"
+          "Race position gained: +3"
         ]
       },
       {
@@ -591,13 +593,13 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 78,
+        "points_gd": 66,
         "breakdown": [
           "Qualifying Position: +10",
           "Both Driver Q3: +10",
           "Fastest Pitstop: +10",
-          "Race Position: +40",
-          "Race position gained: +8"
+          "Race Position: +30",
+          "Race position gained: +6"
         ]
       },
       {
@@ -606,13 +608,13 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 50,
+        "points_gd": 54,
         "breakdown": [
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
           "Fastest Pitstop: +5",
-          "Race Position: +22",
-          "Race Position lost: -4"
+          "Race Position: +25",
+          "Race Position lost: -3"
         ]
       }
     ]
@@ -624,12 +626,12 @@
     "race_date": "2026-12-06",
     "rank": 6,
     "overall_rank": 6,
-    "live_gd_rank": 2,
+    "live_gd_rank": 1,
     "rank_change": 0,
     "team_name": "Yas Bombs",
     "user_name": "Danilo Iglesias",
     "total_points": 5230.0,
-    "gd_points": 188.0,
+    "gd_points": 216.0,
     "budget_remaining": 4.3,
     "team_value": 114.6,
     "cards_used": [
@@ -649,12 +651,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": true,
-        "points_gd": 37,
+        "points_gd": 45,
         "breakdown": [
           "Qualifying Position: +7",
-          "Race Position: +18",
+          "Race Position: +25",
           "Race Fastest lap: +10",
-          "Race position gained: +2"
+          "Race position gained: +3"
         ]
       },
       {
@@ -663,10 +665,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": null,
+        "points_gd": 1,
         "breakdown": [
           "Qualifying Position: +0",
-          "Race Position: +0"
+          "Race Position: +0",
+          "Race position gained: +1"
         ]
       },
       {
@@ -701,11 +704,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 4,
+        "points_gd": 3,
         "breakdown": [
           "Qualifying Position: +0",
           "Race Position: +0",
-          "Race position gained: +4"
+          "Race position gained: +3"
         ]
       },
       {
@@ -729,13 +732,13 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 50,
+        "points_gd": 54,
         "breakdown": [
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
           "Fastest Pitstop: +5",
-          "Race Position: +22",
-          "Race Position lost: -4"
+          "Race Position: +25",
+          "Race Position lost: -3"
         ]
       }
     ]
@@ -752,7 +755,7 @@
     "team_name": "Prisci Prisci",
     "user_name": "Priscila Rigotto",
     "total_points": 5209.0,
-    "gd_points": 125.0,
+    "gd_points": 135.0,
     "budget_remaining": 3.4,
     "team_value": 121.8,
     "cards_used": [],
@@ -770,10 +773,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": null,
+        "points_gd": -1,
         "breakdown": [
           "Qualifying Position: +0",
-          "Race Position: +0"
+          "Race Position: +0",
+          "Race Position lost: -1"
         ]
       },
       {
@@ -807,11 +811,11 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 19,
+        "points_gd": 23,
         "breakdown": [
           "Qualifying Position: +9",
-          "Race Position: +12",
-          "Race Position lost: -2"
+          "Race Position: +15",
+          "Race Position lost: -1"
         ]
       },
       {
@@ -820,11 +824,10 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 1,
+        "points_gd": null,
         "breakdown": [
           "Qualifying Position: +0",
-          "Race Position: +0",
-          "Race position gained: +1"
+          "Race Position: +0"
         ]
       },
       {
@@ -848,13 +851,13 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 50,
+        "points_gd": 54,
         "breakdown": [
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
           "Fastest Pitstop: +5",
-          "Race Position: +22",
-          "Race Position lost: -4"
+          "Race Position: +25",
+          "Race Position lost: -3"
         ]
       }
     ]
@@ -866,12 +869,12 @@
     "race_date": "2026-12-06",
     "rank": 8,
     "overall_rank": 8,
-    "live_gd_rank": 1,
+    "live_gd_rank": 2,
     "rank_change": 0,
     "team_name": "Fiat147",
     "user_name": "Rafael Dias",
     "total_points": 5095.0,
-    "gd_points": 213.0,
+    "gd_points": 201.0,
     "budget_remaining": 0.2,
     "team_value": 132.8,
     "cards_used": [
@@ -891,11 +894,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 35,
+        "points_gd": 27,
         "breakdown": [
           "Qualifying Position: +6",
-          "Race Position: +25",
-          "Race position gained: +4"
+          "Race Position: +18",
+          "Race position gained: +3"
         ]
       },
       {
@@ -904,11 +907,11 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 19,
+        "points_gd": 23,
         "breakdown": [
           "Qualifying Position: +9",
-          "Race Position: +12",
-          "Race Position lost: -2"
+          "Race Position: +15",
+          "Race Position lost: -1"
         ]
       },
       {
@@ -930,11 +933,10 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 1,
+        "points_gd": null,
         "breakdown": [
           "Qualifying Position: +0",
-          "Race Position: +0",
-          "Race position gained: +1"
+          "Race Position: +0"
         ]
       },
       {
@@ -956,13 +958,13 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 50,
+        "points_gd": 54,
         "breakdown": [
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
           "Fastest Pitstop: +5",
-          "Race Position: +22",
-          "Race Position lost: -4"
+          "Race Position: +25",
+          "Race Position lost: -3"
         ]
       },
       {
@@ -971,13 +973,13 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 78,
+        "points_gd": 66,
         "breakdown": [
           "Qualifying Position: +10",
           "Both Driver Q3: +10",
           "Fastest Pitstop: +10",
-          "Race Position: +40",
-          "Race position gained: +8"
+          "Race Position: +30",
+          "Race position gained: +6"
         ]
       }
     ]
@@ -994,7 +996,7 @@
     "team_name": "Semi-aquatic-mammals",
     "user_name": "Guilherme Figueiredo",
     "total_points": 4561.0,
-    "gd_points": 88.0,
+    "gd_points": 100.0,
     "budget_remaining": 0.6,
     "team_value": 116.6,
     "cards_used": [],
@@ -1050,11 +1052,11 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 19,
+        "points_gd": 23,
         "breakdown": [
           "Qualifying Position: +9",
-          "Race Position: +12",
-          "Race Position lost: -2"
+          "Race Position: +15",
+          "Race Position lost: -1"
         ]
       },
       {
@@ -1072,13 +1074,13 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 50,
+        "points_gd": 54,
         "breakdown": [
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
           "Fastest Pitstop: +5",
-          "Race Position: +22",
-          "Race Position lost: -4"
+          "Race Position: +25",
+          "Race Position lost: -3"
         ]
       },
       {
@@ -1128,11 +1130,11 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 19,
+        "points_gd": 23,
         "breakdown": [
           "Qualifying Position: +9",
-          "Race Position: +12",
-          "Race Position lost: -2"
+          "Race Position: +15",
+          "Race Position lost: -1"
         ]
       },
       {
@@ -1230,7 +1232,7 @@
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
     "total_points": 3724.0,
-    "gd_points": 132.0,
+    "gd_points": 147.0,
     "budget_remaining": 0.0,
     "team_value": 121.6,
     "cards_used": [],
@@ -1248,12 +1250,12 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 37,
+        "points_gd": 45,
         "breakdown": [
           "Qualifying Position: +7",
-          "Race Position: +18",
+          "Race Position: +25",
           "Race Fastest lap: +10",
-          "Race position gained: +2"
+          "Race position gained: +3"
         ]
       },
       {
@@ -1262,11 +1264,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 19,
+        "points_gd": 23,
         "breakdown": [
           "Qualifying Position: +9",
-          "Race Position: +12",
-          "Race Position lost: -2"
+          "Race Position: +15",
+          "Race Position lost: -1"
         ]
       },
       {
@@ -1329,13 +1331,13 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 1,
+        "points_gd": 0,
         "breakdown": [
           "Both Driver Q2: +3",
           "Qualifying Position: +0",
           "Fastest Pitstop: +2",
           "Race Position: +0",
-          "Race Position lost: -4"
+          "Race Position lost: -5"
         ]
       }
     ]

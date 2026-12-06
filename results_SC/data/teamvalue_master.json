@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:25:55.141392+00:00",
+  "updated_at": "2026-12-06T14:33:47.241036+00:00",
   "total_rows": 220,
   "races_covered": [
     1,
@@ -9562,15 +9562,15 @@
         "Oliver Bearman"
       ],
       "transfers_in": [
-        "11149",
-        "11051"
+        "11051",
+        "11149"
       ],
       "transfers_in_names": [
-        "Arvid Lindblad",
-        "Gabriel Bortoleto"
+        "Gabriel Bortoleto",
+        "Arvid Lindblad"
       ],
       "transfer_window_open": true,
-      "fetched_at": "2026-12-06T14:25:50.766165+00:00"
+      "fetched_at": "2026-12-06T14:33:43.392111+00:00"
     },
     {
       "user_guid": "af5b6c4a-11b7-11f1-a6ba-3bae984dbbac-0-34875001",
@@ -9606,12 +9606,12 @@
         "Red Bull Racing"
       ],
       "transfers_out": [
-        "29",
-        "11161"
+        "11161",
+        "29"
       ],
       "transfers_out_names": [
-        "Red Bull Racing",
-        "Kimi Antonelli"
+        "Kimi Antonelli",
+        "Red Bull Racing"
       ],
       "transfers_in": [
         "27",
@@ -9622,7 +9622,7 @@
         "Lando Norris"
       ],
       "transfer_window_open": true,
-      "fetched_at": "2026-12-06T14:25:49.570761+00:00"
+      "fetched_at": "2026-12-06T14:33:42.352285+00:00"
     },
     {
       "user_guid": "7f6dff66-11fd-11f1-bed2-d5a4efa941d4-0-178877659",
@@ -9658,23 +9658,23 @@
         "McLaren"
       ],
       "transfers_out": [
-        "11031",
-        "11161"
+        "11161",
+        "11031"
       ],
       "transfers_out_names": [
-        "Oliver Bearman",
-        "Kimi Antonelli"
+        "Kimi Antonelli",
+        "Oliver Bearman"
       ],
       "transfers_in": [
-        "131",
-        "11"
+        "11",
+        "131"
       ],
       "transfers_in_names": [
-        "Max Verstappen",
-        "Alexander Albon"
+        "Alexander Albon",
+        "Max Verstappen"
       ],
       "transfer_window_open": true,
-      "fetched_at": "2026-12-06T14:25:48.978978+00:00"
+      "fetched_at": "2026-12-06T14:33:41.833404+00:00"
     },
     {
       "user_guid": "23694378-196a-11f1-95f5-bf4745e2ae8a-0-190698143",
@@ -9722,15 +9722,15 @@
         "Oliver Bearman"
       ],
       "transfers_in": [
-        "18",
-        "27"
+        "27",
+        "18"
       ],
       "transfers_in_names": [
-        "Pierre Gasly",
-        "McLaren"
+        "McLaren",
+        "Pierre Gasly"
       ],
       "transfer_window_open": true,
-      "fetched_at": "2026-12-06T14:25:51.948655+00:00"
+      "fetched_at": "2026-12-06T14:33:44.433462+00:00"
     },
     {
       "user_guid": "0b3f0038-1368-11f1-a688-fd3d4158bf79-0-35279052",
@@ -9770,7 +9770,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": true,
-      "fetched_at": "2026-12-06T14:25:53.145123+00:00"
+      "fetched_at": "2026-12-06T14:33:45.476685+00:00"
     },
     {
       "user_guid": "6cbc08a2-1844-11f1-a808-cb32621ceb82-0-34753001",
@@ -9806,14 +9806,14 @@
         "Mercedes"
       ],
       "transfers_out": [
+        "27",
         "124",
-        "125",
-        "27"
+        "125"
       ],
       "transfers_out_names": [
+        "McLaren",
         "George Russell",
-        "Carlos Sainz",
-        "McLaren"
+        "Carlos Sainz"
       ],
       "transfers_in": [
         "2636",
@@ -9826,7 +9826,7 @@
         "Max Verstappen"
       ],
       "transfer_window_open": true,
-      "fetched_at": "2026-12-06T14:25:52.547343+00:00"
+      "fetched_at": "2026-12-06T14:33:44.952064+00:00"
     },
     {
       "user_guid": "0f3b086c-1381-11f1-8199-6735aa542fc4-0-179110003",
@@ -9866,7 +9866,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": true,
-      "fetched_at": "2026-12-06T14:25:51.356265+00:00"
+      "fetched_at": "2026-12-06T14:33:43.915226+00:00"
     },
     {
       "user_guid": "2165dde2-11b9-11f1-94eb-47ffa4421334-0-178889519",
@@ -9902,27 +9902,27 @@
         "Ferrari"
       ],
       "transfers_out": [
+        "110",
         "11031",
-        "25",
-        "110"
+        "25"
       ],
       "transfers_out_names": [
+        "Lewis Hamilton",
         "Oliver Bearman",
-        "Ferrari",
-        "Lewis Hamilton"
+        "Ferrari"
       ],
       "transfers_in": [
-        "11",
         "1982",
+        "11",
         "27"
       ],
       "transfers_in_names": [
-        "Alexander Albon",
         "Oscar Piastri",
+        "Alexander Albon",
         "McLaren"
       ],
       "transfer_window_open": true,
-      "fetched_at": "2026-12-06T14:25:50.169605+00:00"
+      "fetched_at": "2026-12-06T14:33:42.873347+00:00"
     },
     {
       "user_guid": "d16d9b66-1840-11f1-8fd8-f70cd60e50e6-0-202971566",
@@ -9962,7 +9962,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": true,
-      "fetched_at": "2026-12-06T14:25:53.746280+00:00"
+      "fetched_at": "2026-12-06T14:33:45.997386+00:00"
     },
     {
       "user_guid": "7f451c50-11bb-11f1-89ff-6508e30e59f0-0-34802661",
@@ -10002,7 +10002,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": true,
-      "fetched_at": "2026-12-06T14:25:54.340449+00:00"
+      "fetched_at": "2026-12-06T14:33:46.516342+00:00"
     },
     {
       "user_guid": "88597cc6-190b-11f1-aa99-f79ef14ce400-0-45799881",
@@ -10042,7 +10042,7 @@
       "transfers_in": [],
       "transfers_in_names": [],
       "transfer_window_open": true,
-      "fetched_at": "2026-12-06T14:25:54.941064+00:00"
+      "fetched_at": "2026-12-06T14:33:47.040815+00:00"
     }
   ]
 }

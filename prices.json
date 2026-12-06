@@ -16712,13 +16712,13 @@
     "price_next_race": null,
     "price_change": 0.0,
     "price_change_pct": 0.0,
-    "gameday_points": 9,
-    "total_points": 475,
+    "gameday_points": 10,
+    "total_points": 476,
     "season_high": 19.5,
     "season_low": 12.5,
     "pct_vs_high": -3.59,
     "pct_vs_low": 50.4,
-    "fetched_at": "2026-12-06T14:25:41.207933+00:00"
+    "fetched_at": "2026-12-06T14:33:34.561132+00:00"
   },
   {
     "player_id": "24",
@@ -16735,13 +16735,13 @@
     "price_next_race": null,
     "price_change": 0.0,
     "price_change_pct": 0.0,
-    "gameday_points": 10,
-    "total_points": -100,
+    "gameday_points": 9,
+    "total_points": -101,
     "season_high": 10.3,
     "season_low": 3.0,
     "pct_vs_high": -70.87,
     "pct_vs_low": 0.0,
-    "fetched_at": "2026-12-06T14:25:41.826578+00:00"
+    "fetched_at": "2026-12-06T14:33:35.163374+00:00"
   },
   {
     "player_id": "2640",
@@ -16758,13 +16758,13 @@
     "price_next_race": null,
     "price_change": 0.0,
     "price_change_pct": 0.0,
-    "gameday_points": 1,
-    "total_points": 383,
+    "gameday_points": 0,
+    "total_points": 382,
     "season_high": 13.4,
     "season_low": 3.8,
     "pct_vs_high": 0.0,
     "pct_vs_low": 252.63,
-    "fetched_at": "2026-12-06T14:25:42.451303+00:00"
+    "fetched_at": "2026-12-06T14:33:35.754500+00:00"
   },
   {
     "player_id": "2641",
@@ -16787,7 +16787,7 @@
     "season_low": 3.0,
     "pct_vs_high": -51.61,
     "pct_vs_low": 0.0,
-    "fetched_at": "2026-12-06T14:25:43.072527+00:00"
+    "fetched_at": "2026-12-06T14:33:36.359000+00:00"
   },
   {
     "player_id": "25",
@@ -16810,7 +16810,7 @@
     "season_low": 23.3,
     "pct_vs_high": 0.0,
     "pct_vs_low": 27.47,
-    "fetched_at": "2026-12-06T14:25:43.696804+00:00"
+    "fetched_at": "2026-12-06T14:33:36.964555+00:00"
   },
   {
     "player_id": "26",
@@ -16827,13 +16827,13 @@
     "price_next_race": null,
     "price_change": 0.0,
     "price_change_pct": 0.0,
-    "gameday_points": 7,
-    "total_points": 337,
+    "gameday_points": 9,
+    "total_points": 339,
     "season_high": 12.8,
     "season_low": 7.4,
     "pct_vs_high": -7.81,
     "pct_vs_low": 59.46,
-    "fetched_at": "2026-12-06T14:25:44.321602+00:00"
+    "fetched_at": "2026-12-06T14:33:37.579524+00:00"
   },
   {
     "player_id": "27",
@@ -16850,13 +16850,13 @@
     "price_next_race": null,
     "price_change": 0.0,
     "price_change_pct": 0.0,
-    "gameday_points": 74,
-    "total_points": 1237,
+    "gameday_points": 66,
+    "total_points": 1229,
     "season_high": 33.9,
     "season_low": 28.5,
     "pct_vs_high": 0.0,
     "pct_vs_low": 18.95,
-    "fetched_at": "2026-12-06T14:25:44.948428+00:00"
+    "fetched_at": "2026-12-06T14:33:38.180959+00:00"
   },
   {
     "player_id": "28",
@@ -16879,7 +16879,7 @@
     "season_low": 29.3,
     "pct_vs_high": 0.0,
     "pct_vs_low": 16.04,
-    "fetched_at": "2026-12-06T14:25:45.576439+00:00"
+    "fetched_at": "2026-12-06T14:33:38.625912+00:00"
   },
   {
     "player_id": "2636",
@@ -16902,7 +16902,7 @@
     "season_low": 6.3,
     "pct_vs_high": 0.0,
     "pct_vs_low": 204.76,
-    "fetched_at": "2026-12-06T14:25:46.201724+00:00"
+    "fetched_at": "2026-12-06T14:33:39.089456+00:00"
   },
   {
     "player_id": "29",
@@ -16919,13 +16919,13 @@
     "price_next_race": null,
     "price_change": 0.0,
     "price_change_pct": 0.0,
-    "gameday_points": 56,
-    "total_points": 1283,
+    "gameday_points": 64,
+    "total_points": 1291,
     "season_high": 34.0,
     "season_low": 28.2,
     "pct_vs_high": 0.0,
     "pct_vs_low": 20.57,
-    "fetched_at": "2026-12-06T14:25:46.631199+00:00"
+    "fetched_at": "2026-12-06T14:33:39.695803+00:00"
   },
   {
     "player_id": "210",
@@ -16942,13 +16942,13 @@
     "price_next_race": null,
     "price_change": 0.0,
     "price_change_pct": 0.0,
-    "gameday_points": 18,
-    "total_points": 277,
+    "gameday_points": 17,
+    "total_points": 276,
     "season_high": 15.6,
     "season_low": 12.0,
     "pct_vs_high": -15.38,
     "pct_vs_low": 10.0,
-    "fetched_at": "2026-12-06T14:25:47.260419+00:00"
+    "fetched_at": "2026-12-06T14:33:40.300545+00:00"
   },
   {
     "player_id": "11",
@@ -16965,13 +16965,13 @@
     "price_next_race": null,
     "price_change": 0.0,
     "price_change_pct": 0.0,
-    "gameday_points": 1,
-    "total_points": -6,
+    "gameday_points": null,
+    "total_points": -7,
     "season_high": 11.6,
     "season_low": 3.2,
     "pct_vs_high": -72.41,
     "pct_vs_low": 0.0,
-    "fetched_at": "2026-12-06T14:25:27.401295+00:00"
+    "fetched_at": "2026-12-06T14:33:21.666848+00:00"
   },
   {
     "player_id": "11149",
@@ -16994,7 +16994,7 @@
     "season_low": 5.6,
     "pct_vs_high": -22.64,
     "pct_vs_low": 46.43,
-    "fetched_at": "2026-12-06T14:25:28.035906+00:00"
+    "fetched_at": "2026-12-06T14:33:21.945185+00:00"
   },
   {
     "player_id": "125",
@@ -17017,7 +17017,7 @@
     "season_low": 7.8,
     "pct_vs_high": -33.85,
     "pct_vs_low": 10.26,
-    "fetched_at": "2026-12-06T14:25:28.665583+00:00"
+    "fetched_at": "2026-12-06T14:33:22.555646+00:00"
   },
   {
     "player_id": "115",
@@ -17034,13 +17034,13 @@
     "price_next_race": null,
     "price_change": 0.0,
     "price_change_pct": 0.0,
-    "gameday_points": 13,
-    "total_points": 566,
+    "gameday_points": 10,
+    "total_points": 563,
     "season_high": 25.0,
     "season_low": 22.8,
     "pct_vs_high": -0.8,
     "pct_vs_low": 8.77,
-    "fetched_at": "2026-12-06T14:25:29.290880+00:00"
+    "fetched_at": "2026-12-06T14:33:23.153374+00:00"
   },
   {
     "player_id": "118",
@@ -17063,7 +17063,7 @@
     "season_low": 7.3,
     "pct_vs_high": -5.61,
     "pct_vs_low": 38.36,
-    "fetched_at": "2026-12-06T14:25:29.913303+00:00"
+    "fetched_at": "2026-12-06T14:33:23.758053+00:00"
   },
   {
     "player_id": "12",
@@ -17080,13 +17080,13 @@
     "price_next_race": null,
     "price_change": 0.0,
     "price_change_pct": 0.0,
-    "gameday_points": 4,
-    "total_points": 24,
+    "gameday_points": 3,
+    "total_points": 23,
     "season_high": 10.0,
     "season_low": 3.6,
     "pct_vs_high": -64.0,
     "pct_vs_low": 0.0,
-    "fetched_at": "2026-12-06T14:25:30.530299+00:00"
+    "fetched_at": "2026-12-06T14:33:24.356013+00:00"
   },
   {
     "player_id": "11059",
@@ -17103,13 +17103,13 @@
     "price_next_race": null,
     "price_change": 0.0,
     "price_change_pct": 0.0,
-    "gameday_points": null,
-    "total_points": 140,
+    "gameday_points": 1,
+    "total_points": 141,
     "season_high": 11.2,
     "season_low": 6.2,
     "pct_vs_high": -26.79,
     "pct_vs_low": 32.26,
-    "fetched_at": "2026-12-06T14:25:31.175195+00:00"
+    "fetched_at": "2026-12-06T14:33:24.952921+00:00"
   },
   {
     "player_id": "11051",
@@ -17132,7 +17132,7 @@
     "season_low": 5.2,
     "pct_vs_high": -11.63,
     "pct_vs_low": 46.15,
-    "fetched_at": "2026-12-06T14:25:31.818940+00:00"
+    "fetched_at": "2026-12-06T14:33:25.549641+00:00"
   },
   {
     "player_id": "124",
@@ -17155,7 +17155,7 @@
     "season_low": 27.1,
     "pct_vs_high": -4.9,
     "pct_vs_low": 0.37,
-    "fetched_at": "2026-12-06T14:25:32.446420+00:00"
+    "fetched_at": "2026-12-06T14:33:26.156416+00:00"
   },
   {
     "player_id": "11032",
@@ -17178,7 +17178,7 @@
     "season_low": 11.5,
     "pct_vs_high": 0.0,
     "pct_vs_low": 46.96,
-    "fetched_at": "2026-12-06T14:25:33.070159+00:00"
+    "fetched_at": "2026-12-06T14:33:26.755868+00:00"
   },
   {
     "player_id": "11161",
@@ -17201,7 +17201,7 @@
     "season_low": 23.2,
     "pct_vs_high": 0.0,
     "pct_vs_low": 20.69,
-    "fetched_at": "2026-12-06T14:25:33.691100+00:00"
+    "fetched_at": "2026-12-06T14:33:27.344414+00:00"
   },
   {
     "player_id": "129",
@@ -17224,7 +17224,7 @@
     "season_low": 3.0,
     "pct_vs_high": -62.5,
     "pct_vs_low": 0.0,
-    "fetched_at": "2026-12-06T14:25:34.325086+00:00"
+    "fetched_at": "2026-12-06T14:33:27.954077+00:00"
   },
   {
     "player_id": "117",
@@ -17247,7 +17247,7 @@
     "season_low": 25.6,
     "pct_vs_high": -2.21,
     "pct_vs_low": 3.91,
-    "fetched_at": "2026-12-06T14:25:34.952349+00:00"
+    "fetched_at": "2026-12-06T14:33:28.559877+00:00"
   },
   {
     "player_id": "110",
@@ -17264,13 +17264,13 @@
     "price_next_race": null,
     "price_change": 0.0,
     "price_change_pct": 0.0,
-    "gameday_points": 10,
-    "total_points": 605,
+    "gameday_points": 13,
+    "total_points": 608,
     "season_high": 25.5,
     "season_low": 22.5,
     "pct_vs_high": 0.0,
     "pct_vs_low": 13.33,
-    "fetched_at": "2026-12-06T14:25:35.564881+00:00"
+    "fetched_at": "2026-12-06T14:33:29.153272+00:00"
   },
   {
     "player_id": "114",
@@ -17293,7 +17293,7 @@
     "season_low": 6.3,
     "pct_vs_high": -1.63,
     "pct_vs_low": 92.06,
-    "fetched_at": "2026-12-06T14:25:36.185694+00:00"
+    "fetched_at": "2026-12-06T14:33:29.755855+00:00"
   },
   {
     "player_id": "131",
@@ -17310,13 +17310,13 @@
     "price_next_race": null,
     "price_change": 0.0,
     "price_change_pct": 0.0,
-    "gameday_points": 37,
-    "total_points": 746,
+    "gameday_points": 45,
+    "total_points": 754,
     "season_high": 29.7,
     "season_low": 27.3,
     "pct_vs_high": 0.0,
     "pct_vs_low": 8.79,
-    "fetched_at": "2026-12-06T14:25:36.805189+00:00"
+    "fetched_at": "2026-12-06T14:33:30.356706+00:00"
   },
   {
     "player_id": "111",
@@ -17333,13 +17333,13 @@
     "price_next_race": null,
     "price_change": 0.0,
     "price_change_pct": 0.0,
-    "gameday_points": null,
-    "total_points": 70,
+    "gameday_points": -1,
+    "total_points": 69,
     "season_high": 7.8,
     "season_low": 3.0,
     "pct_vs_high": -7.69,
     "pct_vs_low": 140.0,
-    "fetched_at": "2026-12-06T14:25:37.434387+00:00"
+    "fetched_at": "2026-12-06T14:33:30.951362+00:00"
   },
   {
     "player_id": "11031",
@@ -17362,7 +17362,7 @@
     "season_low": 4.4,
     "pct_vs_high": -46.81,
     "pct_vs_low": 13.64,
-    "fetched_at": "2026-12-06T14:25:38.050135+00:00"
+    "fetched_at": "2026-12-06T14:33:31.558967+00:00"
   },
   {
     "player_id": "1982",
@@ -17379,13 +17379,13 @@
     "price_next_race": null,
     "price_change": 0.0,
     "price_change_pct": 0.0,
-    "gameday_points": 35,
-    "total_points": 430,
+    "gameday_points": 27,
+    "total_points": 422,
     "season_high": 25.5,
     "season_low": 22.7,
     "pct_vs_high": -9.41,
     "pct_vs_low": 1.76,
-    "fetched_at": "2026-12-06T14:25:38.672087+00:00"
+    "fetched_at": "2026-12-06T14:33:32.154982+00:00"
   },
   {
     "player_id": "18",
@@ -17408,7 +17408,7 @@
     "season_low": 8.4,
     "pct_vs_high": -26.15,
     "pct_vs_low": 14.29,
-    "fetched_at": "2026-12-06T14:25:39.306894+00:00"
+    "fetched_at": "2026-12-06T14:33:32.752388+00:00"
   },
   {
     "player_id": "121",
@@ -17431,7 +17431,7 @@
     "season_low": 3.0,
     "pct_vs_high": -60.53,
     "pct_vs_low": 0.0,
-    "fetched_at": "2026-12-06T14:25:39.939286+00:00"
+    "fetched_at": "2026-12-06T14:33:33.344334+00:00"
   },
   {
     "player_id": "13",
@@ -17454,6 +17454,6 @@
     "season_low": 3.0,
     "pct_vs_high": -49.15,
     "pct_vs_low": 0.0,
-    "fetched_at": "2026-12-06T14:25:40.578904+00:00"
+    "fetched_at": "2026-12-06T14:33:33.963447+00:00"
   }
 ]

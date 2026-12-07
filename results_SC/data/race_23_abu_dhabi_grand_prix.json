@@ -3,15 +3,15 @@
     "race_number": 23,
     "race_name": "Abu Dhabi Grand Prix",
     "race_flag": "🇦🇪",
-    "race_date": "2026-12-06",
+    "race_date": "2026-12-07",
     "rank": 1,
     "overall_rank": 1,
     "live_gd_rank": 8,
     "rank_change": 0,
     "team_name": "Liberius",
     "user_name": "Liberio Junior",
-    "total_points": 6070.0,
-    "gd_points": 128.0,
+    "total_points": 6134.0,
+    "gd_points": 192.0,
     "budget_remaining": 0.6,
     "team_value": 136.9,
     "cards_used": [],
@@ -29,11 +29,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 7,
+        "points_gd": 8,
         "breakdown": [
           "Race Position: +4",
           "Qualifying Position: +10",
-          "Race Position lost: -7"
+          "Race Position lost: -7",
+          "race overtake bonus: +1"
         ]
       },
       {
@@ -42,11 +43,12 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 23,
+        "points_gd": 29,
         "breakdown": [
           "Race Position: +15",
           "Qualifying Position: +9",
-          "Race Position lost: -1"
+          "Race Position lost: -1",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -67,10 +69,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": -20,
+        "points_gd": -13,
         "breakdown": [
           "Qualifying Position: +0",
-          "Race not classified : -20"
+          "Race not classified : -20",
+          "race overtake bonus: +7"
         ]
       },
       {
@@ -79,11 +82,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 2,
+        "points_gd": 8,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +0",
-          "Race position gained: +2"
+          "Race position gained: +2",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -92,12 +96,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 49,
+        "points_gd": 71,
         "breakdown": [
-          "Race Position: +25",
+          "Race Position: +27",
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
-          "Race Position lost: -3"
+          "Race Position lost: -2",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +9"
         ]
       },
       {
@@ -106,13 +112,15 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 62,
+        "points_gd": 78,
         "breakdown": [
           "Race Position: +29",
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
           "Race Position lost: -4",
-          "Race Fastest lap: +10"
+          "Race Fastest lap: +10",
+          "Fastest Pitstop: +5",
+          "race overtake bonus: +11"
         ]
       }
     ]
@@ -121,15 +129,15 @@
     "race_number": 23,
     "race_name": "Abu Dhabi Grand Prix",
     "race_flag": "🇦🇪",
-    "race_date": "2026-12-06",
+    "race_date": "2026-12-07",
     "rank": 2,
     "overall_rank": 2,
-    "live_gd_rank": 4,
+    "live_gd_rank": 6,
     "rank_change": 0,
     "team_name": "Ixxtain",
     "user_name": "Raphael Stein",
-    "total_points": 5946.0,
-    "gd_points": 146.0,
+    "total_points": 6001.0,
+    "gd_points": 201.0,
     "budget_remaining": 3.0,
     "team_value": 142.1,
     "cards_used": [],
@@ -159,11 +167,12 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 19,
+        "points_gd": 21,
         "breakdown": [
-          "Race Position: +12",
+          "Race Position: +10",
           "Qualifying Position: +4",
-          "Race position gained: +3"
+          "Race position gained: +2",
+          "race overtake bonus: +5"
         ]
       },
       {
@@ -172,11 +181,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 16,
+        "points_gd": 22,
         "breakdown": [
-          "Race Position: +10",
+          "Race Position: +12",
           "Qualifying Position: +8",
-          "Race Position lost: -2"
+          "Race Position lost: -1",
+          "race overtake bonus: +3"
         ]
       },
       {
@@ -185,11 +195,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 5,
+        "points_gd": 11,
         "breakdown": [
           "Race Position: +1",
           "Qualifying Position: +0",
-          "Race position gained: +4"
+          "Race position gained: +4",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -198,10 +209,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": null,
+        "points_gd": 4,
         "breakdown": [
           "Race Position: +0",
-          "Qualifying Position: +0"
+          "Qualifying Position: +0",
+          "race overtake bonus: +4"
         ]
       },
       {
@@ -210,12 +222,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 49,
+        "points_gd": 71,
         "breakdown": [
-          "Race Position: +25",
+          "Race Position: +27",
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
-          "Race Position lost: -3"
+          "Race Position lost: -2",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +9"
         ]
       },
       {
@@ -224,12 +238,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 56,
+        "points_gd": 69,
         "breakdown": [
-          "Race Position: +30",
+          "Race Position: +28",
           "Qualifying Position: +10",
           "Both Driver Q3: +10",
-          "Race position gained: +6"
+          "Race position gained: +5",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +6"
         ]
       }
     ]
@@ -238,15 +254,15 @@
     "race_number": 23,
     "race_name": "Abu Dhabi Grand Prix",
     "race_flag": "🇦🇪",
-    "race_date": "2026-12-06",
+    "race_date": "2026-12-07",
     "rank": 3,
     "overall_rank": 3,
     "live_gd_rank": 3,
     "rank_change": 0,
     "team_name": "torcida do Liberio",
     "user_name": "Vinicius Agostini",
-    "total_points": 5743.0,
-    "gd_points": 169.0,
+    "total_points": 5809.0,
+    "gd_points": 235.0,
     "budget_remaining": 3.0,
     "team_value": 132.9,
     "cards_used": [
@@ -266,13 +282,14 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 55,
+        "points_gd": 65,
         "breakdown": [
           "Driver Of Day: +10",
           "Race Position: +25",
           "Qualifying Position: +7",
           "Race position gained: +3",
-          "Race Fastest lap: +10"
+          "Race Fastest lap: +10",
+          "race overtake bonus: +10"
         ]
       },
       {
@@ -281,11 +298,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 3,
+        "points_gd": 6,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +0",
-          "Race position gained: +3"
+          "Race position gained: +3",
+          "race overtake bonus: +3"
         ]
       },
       {
@@ -294,10 +312,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": null,
+        "points_gd": 4,
         "breakdown": [
           "Race Position: +0",
-          "Qualifying Position: +0"
+          "Qualifying Position: +0",
+          "race overtake bonus: +4"
         ]
       },
       {
@@ -306,11 +325,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 16,
+        "points_gd": 22,
         "breakdown": [
-          "Race Position: +10",
+          "Race Position: +12",
           "Qualifying Position: +8",
-          "Race Position lost: -2"
+          "Race Position lost: -1",
+          "race overtake bonus: +3"
         ]
       },
       {
@@ -319,11 +339,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 3,
+        "points_gd": 9,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +0",
-          "Race position gained: +3"
+          "Race position gained: +3",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -332,12 +353,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 49,
+        "points_gd": 71,
         "breakdown": [
-          "Race Position: +25",
+          "Race Position: +27",
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
-          "Race Position lost: -3"
+          "Race Position lost: -2",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +9"
         ]
       },
       {
@@ -346,12 +369,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 56,
+        "points_gd": 69,
         "breakdown": [
-          "Race Position: +30",
+          "Race Position: +28",
           "Qualifying Position: +10",
           "Both Driver Q3: +10",
-          "Race position gained: +6"
+          "Race position gained: +5",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -360,11 +385,12 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 23,
+        "points_gd": 29,
         "breakdown": [
           "Race Position: +15",
           "Qualifying Position: +9",
-          "Race Position lost: -1"
+          "Race Position lost: -1",
+          "race overtake bonus: +6"
         ]
       }
     ]
@@ -373,15 +399,15 @@
     "race_number": 23,
     "race_name": "Abu Dhabi Grand Prix",
     "race_flag": "🇦🇪",
-    "race_date": "2026-12-06",
+    "race_date": "2026-12-07",
     "rank": 4,
     "overall_rank": 4,
-    "live_gd_rank": 7,
+    "live_gd_rank": 5,
     "rank_change": 0,
     "team_name": "CarretaFuracao",
     "user_name": "Robson Jardim",
-    "total_points": 5601.0,
-    "gd_points": 135.0,
+    "total_points": 5672.0,
+    "gd_points": 206.0,
     "budget_remaining": 3.7,
     "team_value": 133.4,
     "cards_used": [],
@@ -399,11 +425,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 4,
+        "points_gd": 7,
         "breakdown": [
           "Race Position: +2",
           "Qualifying Position: +0",
-          "Race position gained: +2"
+          "Race position gained: +2",
+          "race overtake bonus: +3"
         ]
       },
       {
@@ -412,11 +439,12 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 23,
+        "points_gd": 29,
         "breakdown": [
           "Race Position: +15",
           "Qualifying Position: +9",
-          "Race Position lost: -1"
+          "Race Position lost: -1",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -425,10 +453,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": -20,
+        "points_gd": -13,
         "breakdown": [
           "Qualifying Position: +0",
-          "Race not classified : -20"
+          "Race not classified : -20",
+          "race overtake bonus: +7"
         ]
       },
       {
@@ -437,11 +466,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": -2,
+        "points_gd": 6,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +1",
-          "Race Position lost: -3"
+          "Race Position lost: -3",
+          "race overtake bonus: +8"
         ]
       },
       {
@@ -450,11 +480,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 2,
+        "points_gd": 8,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +0",
-          "Race position gained: +2"
+          "Race position gained: +2",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -463,12 +494,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 56,
+        "points_gd": 69,
         "breakdown": [
-          "Race Position: +30",
+          "Race Position: +28",
           "Qualifying Position: +10",
           "Both Driver Q3: +10",
-          "Race position gained: +6"
+          "Race position gained: +5",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -477,12 +510,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 49,
+        "points_gd": 71,
         "breakdown": [
-          "Race Position: +25",
+          "Race Position: +27",
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
-          "Race Position lost: -3"
+          "Race Position lost: -2",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +9"
         ]
       }
     ]
@@ -491,15 +526,15 @@
     "race_number": 23,
     "race_name": "Abu Dhabi Grand Prix",
     "race_flag": "🇦🇪",
-    "race_date": "2026-12-06",
+    "race_date": "2026-12-07",
     "rank": 5,
     "overall_rank": 5,
-    "live_gd_rank": 5,
+    "live_gd_rank": 4,
     "rank_change": 0,
     "team_name": "Stradale  Mucci",
     "user_name": "Fabio Mucci",
-    "total_points": 5406.0,
-    "gd_points": 144.0,
+    "total_points": 5472.0,
+    "gd_points": 210.0,
     "budget_remaining": 0.3,
     "team_value": 116.9,
     "cards_used": [],
@@ -517,11 +552,12 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 23,
+        "points_gd": 29,
         "breakdown": [
           "Race Position: +15",
           "Qualifying Position: +9",
-          "Race Position lost: -1"
+          "Race Position lost: -1",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -542,11 +578,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 3,
+        "points_gd": 9,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +0",
-          "Race position gained: +3"
+          "Race position gained: +3",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -555,11 +592,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 5,
+        "points_gd": 11,
         "breakdown": [
           "Race Position: +1",
           "Qualifying Position: +0",
-          "Race position gained: +4"
+          "Race position gained: +4",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -568,11 +606,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 3,
+        "points_gd": 10,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +0",
-          "Race position gained: +3"
+          "Race position gained: +3",
+          "race overtake bonus: +7"
         ]
       },
       {
@@ -581,12 +620,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 56,
+        "points_gd": 69,
         "breakdown": [
-          "Race Position: +30",
+          "Race Position: +28",
           "Qualifying Position: +10",
           "Both Driver Q3: +10",
-          "Race position gained: +6"
+          "Race position gained: +5",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -595,12 +636,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 49,
+        "points_gd": 71,
         "breakdown": [
-          "Race Position: +25",
+          "Race Position: +27",
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
-          "Race Position lost: -3"
+          "Race Position lost: -2",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +9"
         ]
       }
     ]
@@ -609,15 +652,15 @@
     "race_number": 23,
     "race_name": "Abu Dhabi Grand Prix",
     "race_flag": "🇦🇪",
-    "race_date": "2026-12-06",
+    "race_date": "2026-12-07",
     "rank": 6,
     "overall_rank": 6,
     "live_gd_rank": 1,
     "rank_change": 0,
     "team_name": "Yas Bombs",
     "user_name": "Danilo Iglesias",
-    "total_points": 5375.0,
-    "gd_points": 226.0,
+    "total_points": 5462.0,
+    "gd_points": 313.0,
     "budget_remaining": 4.3,
     "team_value": 114.6,
     "cards_used": [
@@ -637,13 +680,14 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": true,
-        "points_gd": 55,
+        "points_gd": 65,
         "breakdown": [
           "Driver Of Day: +10",
           "Race Position: +25",
           "Qualifying Position: +7",
           "Race position gained: +3",
-          "Race Fastest lap: +10"
+          "Race Fastest lap: +10",
+          "race overtake bonus: +10"
         ]
       },
       {
@@ -652,11 +696,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 2,
+        "points_gd": 8,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +0",
-          "Race position gained: +2"
+          "Race position gained: +2",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -665,11 +710,12 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 7,
+        "points_gd": 8,
         "breakdown": [
           "Race Position: +4",
           "Qualifying Position: +10",
-          "Race Position lost: -7"
+          "Race Position lost: -7",
+          "race overtake bonus: +1"
         ]
       },
       {
@@ -678,11 +724,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 3,
+        "points_gd": 6,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +0",
-          "Race position gained: +3"
+          "Race position gained: +3",
+          "race overtake bonus: +3"
         ]
       },
       {
@@ -691,11 +738,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 3,
+        "points_gd": 9,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +0",
-          "Race position gained: +3"
+          "Race position gained: +3",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -704,13 +752,15 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": -10,
+        "points_gd": 8,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +3",
           "Race not classified : -20",
           "Both Driver Q3: +10",
-          "Race Position lost: -3"
+          "Race Position lost: -3",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +8"
         ]
       },
       {
@@ -719,12 +769,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 49,
+        "points_gd": 71,
         "breakdown": [
-          "Race Position: +25",
+          "Race Position: +27",
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
-          "Race Position lost: -3"
+          "Race Position lost: -2",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +9"
         ]
       }
     ]
@@ -733,15 +785,15 @@
     "race_number": 23,
     "race_name": "Abu Dhabi Grand Prix",
     "race_flag": "🇦🇪",
-    "race_date": "2026-12-06",
+    "race_date": "2026-12-07",
     "rank": 7,
     "overall_rank": 7,
     "live_gd_rank": 9,
     "rank_change": 0,
     "team_name": "Prisci Prisci",
     "user_name": "Priscila Rigotto",
-    "total_points": 5251.0,
-    "gd_points": 106.0,
+    "total_points": 5325.0,
+    "gd_points": 180.0,
     "budget_remaining": 3.4,
     "team_value": 121.8,
     "cards_used": [],
@@ -759,10 +811,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": null,
+        "points_gd": 4,
         "breakdown": [
           "Race Position: +0",
-          "Qualifying Position: +0"
+          "Qualifying Position: +0",
+          "race overtake bonus: +4"
         ]
       },
       {
@@ -771,10 +824,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": -20,
+        "points_gd": -13,
         "breakdown": [
           "Qualifying Position: +0",
-          "Race not classified : -20"
+          "Race not classified : -20",
+          "race overtake bonus: +7"
         ]
       },
       {
@@ -783,11 +837,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": -2,
+        "points_gd": 6,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +1",
-          "Race Position lost: -3"
+          "Race Position lost: -3",
+          "race overtake bonus: +8"
         ]
       },
       {
@@ -796,11 +851,12 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 23,
+        "points_gd": 29,
         "breakdown": [
           "Race Position: +15",
           "Qualifying Position: +9",
-          "Race Position lost: -1"
+          "Race Position lost: -1",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -809,10 +865,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": null,
+        "points_gd": 4,
         "breakdown": [
           "Race Position: +0",
-          "Qualifying Position: +0"
+          "Qualifying Position: +0",
+          "race overtake bonus: +4"
         ]
       },
       {
@@ -821,12 +878,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 33,
+        "points_gd": 50,
         "breakdown": [
           "Race Position: +14",
           "Qualifying Position: +8",
           "Both Driver Q3: +10",
-          "Race position gained: +1"
+          "Race position gained: +1",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +7"
         ]
       },
       {
@@ -835,12 +894,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 49,
+        "points_gd": 71,
         "breakdown": [
-          "Race Position: +25",
+          "Race Position: +27",
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
-          "Race Position lost: -3"
+          "Race Position lost: -2",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +9"
         ]
       }
     ]
@@ -849,15 +910,15 @@
     "race_number": 23,
     "race_name": "Abu Dhabi Grand Prix",
     "race_flag": "🇦🇪",
-    "race_date": "2026-12-06",
+    "race_date": "2026-12-07",
     "rank": 8,
     "overall_rank": 8,
     "live_gd_rank": 2,
     "rank_change": 0,
     "team_name": "Fiat147",
     "user_name": "Rafael Dias",
-    "total_points": 5210.0,
-    "gd_points": 186.0,
+    "total_points": 5271.0,
+    "gd_points": 247.0,
     "budget_remaining": 0.2,
     "team_value": 132.8,
     "cards_used": [
@@ -877,11 +938,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 27,
+        "points_gd": 28,
         "breakdown": [
           "Race Position: +18",
           "Qualifying Position: +6",
-          "Race position gained: +3"
+          "Race position gained: +3",
+          "race overtake bonus: +1"
         ]
       },
       {
@@ -890,11 +952,12 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 23,
+        "points_gd": 29,
         "breakdown": [
           "Race Position: +15",
           "Qualifying Position: +9",
-          "Race Position lost: -1"
+          "Race Position lost: -1",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -903,10 +966,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": -20,
+        "points_gd": -13,
         "breakdown": [
           "Qualifying Position: +0",
-          "Race not classified : -20"
+          "Race not classified : -20",
+          "race overtake bonus: +7"
         ]
       },
       {
@@ -915,10 +979,11 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": null,
+        "points_gd": 4,
         "breakdown": [
           "Race Position: +0",
-          "Qualifying Position: +0"
+          "Qualifying Position: +0",
+          "race overtake bonus: +4"
         ]
       },
       {
@@ -927,11 +992,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 3,
+        "points_gd": 6,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +0",
-          "Race position gained: +3"
+          "Race position gained: +3",
+          "race overtake bonus: +3"
         ]
       },
       {
@@ -940,12 +1006,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 49,
+        "points_gd": 71,
         "breakdown": [
-          "Race Position: +25",
+          "Race Position: +27",
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
-          "Race Position lost: -3"
+          "Race Position lost: -2",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +9"
         ]
       },
       {
@@ -954,12 +1022,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 56,
+        "points_gd": 69,
         "breakdown": [
-          "Race Position: +30",
+          "Race Position: +28",
           "Qualifying Position: +10",
           "Both Driver Q3: +10",
-          "Race position gained: +6"
+          "Race position gained: +5",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +6"
         ]
       }
     ]
@@ -968,15 +1038,15 @@
     "race_number": 23,
     "race_name": "Abu Dhabi Grand Prix",
     "race_flag": "🇦🇪",
-    "race_date": "2026-12-06",
+    "race_date": "2026-12-07",
     "rank": 9,
     "overall_rank": 9,
     "live_gd_rank": 11,
     "rank_change": 0,
     "team_name": "Semi-aquatic-mammals",
     "user_name": "Guilherme Figueiredo",
-    "total_points": 4550.0,
-    "gd_points": 45.0,
+    "total_points": 4616.0,
+    "gd_points": 111.0,
     "budget_remaining": 0.6,
     "team_value": 116.6,
     "cards_used": [],
@@ -1006,11 +1076,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": -2,
+        "points_gd": 6,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +1",
-          "Race Position lost: -3"
+          "Race Position lost: -3",
+          "race overtake bonus: +8"
         ]
       },
       {
@@ -1019,11 +1090,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 5,
+        "points_gd": 11,
         "breakdown": [
           "Race Position: +1",
           "Qualifying Position: +0",
-          "Race position gained: +4"
+          "Race position gained: +4",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -1032,11 +1104,12 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 23,
+        "points_gd": 29,
         "breakdown": [
           "Race Position: +15",
           "Qualifying Position: +9",
-          "Race Position lost: -1"
+          "Race Position lost: -1",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -1054,12 +1127,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 49,
+        "points_gd": 71,
         "breakdown": [
-          "Race Position: +25",
+          "Race Position: +27",
           "Qualifying Position: +17",
           "Both Driver Q3: +10",
-          "Race Position lost: -3"
+          "Race Position lost: -2",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +9"
         ]
       },
       {
@@ -1068,13 +1143,15 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": -10,
+        "points_gd": 8,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +3",
           "Race not classified : -20",
           "Both Driver Q3: +10",
-          "Race Position lost: -3"
+          "Race Position lost: -3",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +8"
         ]
       }
     ]
@@ -1083,15 +1160,15 @@
     "race_number": 23,
     "race_name": "Abu Dhabi Grand Prix",
     "race_flag": "🇦🇪",
-    "race_date": "2026-12-06",
+    "race_date": "2026-12-07",
     "rank": 10,
     "overall_rank": 10,
     "live_gd_rank": 10,
     "rank_change": 0,
     "team_name": "Mucci_Senior",
     "user_name": "Ricardo Mucci",
-    "total_points": 4373.0,
-    "gd_points": 54.0,
+    "total_points": 4436.0,
+    "gd_points": 117.0,
     "budget_remaining": 7.6,
     "team_value": 115.4,
     "cards_used": [],
@@ -1109,11 +1186,12 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 23,
+        "points_gd": 29,
         "breakdown": [
           "Race Position: +15",
           "Qualifying Position: +9",
-          "Race Position lost: -1"
+          "Race Position lost: -1",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -1122,11 +1200,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 4,
+        "points_gd": 7,
         "breakdown": [
           "Race Position: +2",
           "Qualifying Position: +0",
-          "Race position gained: +2"
+          "Race position gained: +2",
+          "race overtake bonus: +3"
         ]
       },
       {
@@ -1135,11 +1214,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 1,
+        "points_gd": 6,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +0",
-          "Race position gained: +1"
+          "Race position gained: +1",
+          "race overtake bonus: +5"
         ]
       },
       {
@@ -1160,11 +1240,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": -2,
+        "points_gd": 6,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +1",
-          "Race Position lost: -3"
+          "Race Position lost: -3",
+          "race overtake bonus: +8"
         ]
       },
       {
@@ -1173,12 +1254,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 33,
+        "points_gd": 50,
         "breakdown": [
           "Race Position: +14",
           "Qualifying Position: +8",
           "Both Driver Q3: +10",
-          "Race position gained: +1"
+          "Race position gained: +1",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +7"
         ]
       },
       {
@@ -1187,13 +1270,15 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": -10,
+        "points_gd": 8,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +3",
           "Race not classified : -20",
           "Both Driver Q3: +10",
-          "Race Position lost: -3"
+          "Race Position lost: -3",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +8"
         ]
       }
     ]
@@ -1202,15 +1287,15 @@
     "race_number": 23,
     "race_name": "Abu Dhabi Grand Prix",
     "race_flag": "🇦🇪",
-    "race_date": "2026-12-06",
+    "race_date": "2026-12-07",
     "rank": 11,
     "overall_rank": 11,
-    "live_gd_rank": 6,
+    "live_gd_rank": 7,
     "rank_change": 0,
     "team_name": "Edu Lima",
     "user_name": "Eduardo Santos Lima",
-    "total_points": 3816.0,
-    "gd_points": 138.0,
+    "total_points": 3878.0,
+    "gd_points": 200.0,
     "budget_remaining": 0.0,
     "team_value": 121.6,
     "cards_used": [],
@@ -1228,13 +1313,14 @@
         "type": "Driver",
         "is_captain": true,
         "is_megacap": false,
-        "points_gd": 55,
+        "points_gd": 65,
         "breakdown": [
           "Driver Of Day: +10",
           "Race Position: +25",
           "Qualifying Position: +7",
           "Race position gained: +3",
-          "Race Fastest lap: +10"
+          "Race Fastest lap: +10",
+          "race overtake bonus: +10"
         ]
       },
       {
@@ -1243,11 +1329,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 23,
+        "points_gd": 29,
         "breakdown": [
           "Race Position: +15",
           "Qualifying Position: +9",
-          "Race Position lost: -1"
+          "Race Position lost: -1",
+          "race overtake bonus: +6"
         ]
       },
       {
@@ -1256,11 +1343,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 4,
+        "points_gd": 7,
         "breakdown": [
           "Race Position: +2",
           "Qualifying Position: +0",
-          "Race position gained: +2"
+          "Race position gained: +2",
+          "race overtake bonus: +3"
         ]
       },
       {
@@ -1269,11 +1357,12 @@
         "type": "Driver",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 3,
+        "points_gd": 6,
         "breakdown": [
           "Race Position: +0",
           "Qualifying Position: +0",
-          "Race position gained: +3"
+          "Race position gained: +3",
+          "race overtake bonus: +3"
         ]
       },
       {
@@ -1294,12 +1383,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": 33,
+        "points_gd": 50,
         "breakdown": [
           "Race Position: +14",
           "Qualifying Position: +8",
           "Both Driver Q3: +10",
-          "Race position gained: +1"
+          "Race position gained: +1",
+          "Fastest Pitstop: +10",
+          "race overtake bonus: +7"
         ]
       },
       {
@@ -1308,12 +1399,14 @@
         "type": "Constructor",
         "is_captain": false,
         "is_megacap": false,
-        "points_gd": -17,
+        "points_gd": -4,
         "breakdown": [
           "Both Driver Q2: +3",
           "Race Position: +0",
           "Qualifying Position: +0",
-          "Race not classified : -20"
+          "Race not classified : -20",
+          "Fastest Pitstop: +2",
+          "race overtake bonus: +11"
         ]
       }
     ]
